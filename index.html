@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reno K — Multidisciplinary Designer &amp; Visual Storyteller</title>
+<meta name="description" content="Reno K is a designer in India, working across brand communication, marketing design, visual storytelling, AI and design education.">
+<meta property="og:title" content="Reno K — Multidisciplinary Designer & Visual Storyteller">
+<meta property="og:description" content="Reno K is a designer in India, working across brand communication, marketing design, visual storytelling, AI and design education.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/me-about.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="Reno K's editorial personal portfolio: selected work with case studies (PMI San Francisco Bay Area, Sun News, Film Companion, Netrocon Digital, Notion Press, ICAT, IELTS, IDP, Shrus Eternity, Grundfos, Thin Black Brush), about, experience, fun photos and a Let's talk page.">>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&family=Caveat:wght@500;600&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2211.5%22 fill=%22none%22 stroke=%22%2320201E%22 stroke-width=%227%22/%3E%3C/svg%3E">
+<style>
+/* ===== Tokens: edit colours and type here ===== */
+:root{
+  --bg:#FAF9F6;--ink:#20201E;--mute:#696965;--soft:#8F8E89;--line:#E5E3DE;--tint:#F1EFEA;--card:#FFFFFF;
+  --accent:#4C7CF0; /* brand blue from Reno's guidelines; swap to #E85935 if wanted */
+  --grey:var(--mute);--mist:var(--tint);
+  --sans:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Caveat","Segoe Print","Bradley Hand",cursive;--mono:"Geist Mono",ui-monospace,Menlo,monospace;
+  --max:1120px;--ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:6px;z-index:200}.skip:focus{left:8px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono);font-size:13px;letter-spacing:.01em;color:var(--mute)}
+.it{font-family:var(--serif);font-style:normal;font-weight:600;letter-spacing:0;color:var(--accent)}
+.dim{color:var(--mute)}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:var(--bg);transition:box-shadow .3s}
+.nav.sc{box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:72px}
+.wm{display:inline-flex;align-items:center;font-family:"Plus Jakarta Sans",var(--sans);font-weight:800;font-size:22px;letter-spacing:-.02em;line-height:1;user-select:none}
+.wm canvas.o{width:.98em;height:.98em;margin-left:-.07em}
+.nav nav{margin-left:auto}.nav ul{list-style:none;display:flex;gap:4px;padding:0}
+.nav ul a{position:relative;display:block;padding:8px 10px;font-size:15px;color:var(--mute);transition:color .2s}
+.nav ul a:after{content:"";position:absolute;left:10px;right:10px;bottom:4px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
+.nav ul a:hover,.nav ul a.on{color:var(--ink)}
+.nav ul a:hover:after,.nav ul a.on:after{transform:scaleX(1);transform-origin:left}
+.nav ul a.talk{color:var(--ink)}
+.nav ul a.talk:after{background:var(--accent)}
+.arw{display:inline-block;transition:transform .3s var(--ease)}
+a:hover .arw,button:hover .arw{transform:translate(2px,-2px)}
+.arw.dn{transition:transform .3s var(--ease)}a:hover .arw.dn{transform:translateY(3px)}
+/* pages */
+main>section{display:none}
+main>section.on{display:block}
+/* reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.rv.in{opacity:1;transform:none}
+/* hero */
+.hero{padding:clamp(28px,4.5vw,56px) 0 clamp(28px,4vw,48px)}
+.hero .hi{font-size:18px;color:var(--mute);margin-bottom:14px}
+.hero h1{font-weight:500;font-size:clamp(36px,5.2vw,60px);line-height:1.04;letter-spacing:-.04em}
+.hero h1 .it{font-size:1.28em;line-height:.8}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);transition:transform .7s var(--ease)}
+.hero.in h1 .ln>span{transform:none}
+.hero .row{display:grid;grid-template-columns:1.2fr 1fr;gap:24px 64px;margin-top:28px;align-items:start}
+.hero p{font-size:19px;color:var(--mute);max-width:56ch}
+.hero p+p{margin-top:12px}
+.hero .links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:20px}
+.tl{font-size:17px;font-weight:500;border-bottom:1.5px solid var(--line);padding-bottom:2px;transition:border-color .25s}
+.tl:hover{border-color:var(--ink)}
+/* hover-reveal words */
+.hw{position:relative;line-height:1;color:var(--ink);font-family:var(--serif);font-weight:600;font-size:1.35em;cursor:default;border-bottom:1px dashed var(--soft)}
+.hw img{position:absolute;left:50%;bottom:calc(100% + 10px);width:150px;height:auto;max-width:none;border-radius:4px;box-shadow:0 16px 40px -14px rgba(32,32,30,.45);transform:translate(-50%,8px) rotate(-3deg) scale(.92);opacity:0;pointer-events:none;transition:opacity .25s,transform .35s var(--ease);z-index:5}
+.hw:hover img,.hw:focus img,.hw.show img{opacity:1;transform:translate(-50%,0) rotate(-3deg) scale(1)}
+/* section heads */
+.sec{padding:clamp(56px,8vw,104px) 0;border-top:1px solid var(--line)}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:24px 48px;align-items:end;margin-bottom:clamp(24px,3vw,36px)}
+.sh h2,.pg h1{font-weight:500;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.035em}
+.sh p{color:var(--mute);font-size:17px;max-width:44ch}
+/* work cards */
+#work{border-top:0;padding-top:clamp(16px,2vw,24px)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,64px) clamp(20px,3vw,32px)}
+.card{display:block;grid-column:span 1}
+.card.full{grid-column:1/-1}
+.media{position:relative;overflow:hidden;border-radius:6px;background:var(--tint);aspect-ratio:4/3}
+.card.full .media{aspect-ratio:16/8}
+.media img,.media video{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.card:hover .media img,.card:hover .media video,.card:hover .media .ph{transform:scale(1.025)}
+.ci{display:grid;grid-template-columns:1fr auto;gap:4px 16px;margin-top:18px}
+.ci h3{font-weight:500;font-size:clamp(22px,2.6vw,32px);line-height:1.15;letter-spacing:-.03em}
+.ci .arw{font-size:22px;color:var(--mute)}
+.card:hover .ci .arw{color:var(--accent)}
+.ci p{grid-column:1/-1;color:var(--mute);font-size:17px;max-width:60ch}
+.ci .mono{grid-column:1/-1;margin-top:6px}
+.tag{position:absolute;right:12px;bottom:12px;font-family:var(--mono);font-size:11px;background:var(--bg);color:var(--ink);padding:4px 8px;border-radius:3px;z-index:2}
+/* placeholder compositions */
+.ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(18px,3vw,36px);transition:transform .5s var(--ease)}
+.ph .big{font-family:var(--serif);font-weight:600;font-size:clamp(42px,6vw,80px);line-height:.9}
+.ph .rule{height:1px;background:currentColor;opacity:.25;margin:6px 0}
+.ph-ting{background:#20201E;color:#FAF9F6}
+.ph-ting .tick{display:flex;gap:18px;font-family:var(--mono);font-size:12px;opacity:.7;white-space:nowrap;animation:tick 18s linear infinite}
+@keyframes tick{to{transform:translateX(-50%)}}
+.ph .mono{color:inherit;opacity:.7}
+/* about teaser */
+.h2x{font-weight:500;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.035em;margin-bottom:24px;max-width:18ch}
+.ab{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(28px,5vw,72px);align-items:start}
+.ab figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.ab figcaption{margin-top:8px}
+.prose p{font-size:19px;color:var(--mute);max-width:58ch}
+.prose p+p{margin-top:16px}
+.prose p.first{color:var(--ink);font-size:21px}
+.close{margin-top:28px;font-family:var(--serif);font-weight:600;font-size:36px;line-height:1.1;color:var(--accent)}
+@media (min-width:901px){.ab-pg{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,6vw,88px)}.ab-pg figure{position:sticky;top:110px}.ab-pg .prose{padding-top:4px}}
+/* experience */
+.xp{list-style:none;padding:0;border-top:1px solid var(--line)}
+.xp li{border-bottom:1px solid var(--line)}
+.xp button{width:100%;display:grid;grid-template-columns:1.1fr 1.5fr 110px 24px;gap:16px;align-items:baseline;padding:20px 0;background:none;border:0;text-align:left;cursor:pointer}
+.xp .org{font-weight:500;font-size:19px}
+.xp .role{color:var(--mute);font-size:17px}
+.xp .pm{font-family:var(--mono);font-size:18px;color:var(--mute);transition:transform .3s var(--ease);justify-self:end}
+.xp li.op .pm{transform:rotate(45deg)}
+.xp .dt{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s var(--ease)}
+.xp li.op .dt{grid-template-rows:1fr}
+.xp .dt>div{overflow:hidden}
+.xp .dt p{color:var(--mute);font-size:16px;max-width:64ch;padding:0 0 20px}
+.xp-foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:24px}
+/* currently */
+.now{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;border-top:1px solid var(--line);padding-top:24px}
+.now dt{font-family:var(--mono);font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.now dd{margin:0;font-size:17px;line-height:1.4}
+/* contact */
+.ct h2{font-weight:500;font-size:clamp(36px,6vw,72px);line-height:1.02;letter-spacing:-.04em;max-width:14ch}
+.ct p{font-size:19px;color:var(--mute);margin-top:20px;max-width:46ch}
+.btn{display:inline-flex;align-items:center;gap:8px;margin-top:32px;background:var(--ink);color:var(--bg);font-weight:500;font-size:17px;padding:14px 22px;border-radius:999px;transition:background .25s}
+.btn:hover{background:#000}
+.cl{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:28px}
+/* footer */
+footer{border-top:1px solid var(--line);padding:32px 0 40px;margin-top:0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:14px;color:var(--mute)}
+footer button{background:none;border:0;cursor:pointer;color:var(--mute);font-size:14px;padding:0}
+footer button:hover{color:var(--ink)}
+/* generic page */
+.pg{padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(56px,8vw,96px)}
+.pg .lead{font-size:19px;color:var(--mute);max-width:56ch;margin-top:16px}
+/* case study */
+.cs-top{padding:clamp(32px,5vw,64px) 0 32px}
+.cs-top .back{font-size:15px;color:var(--mute)}
+.cs-top .back:hover{color:var(--ink)}
+.cs-top h1{font-weight:500;font-size:clamp(34px,5.4vw,64px);line-height:1.04;letter-spacing:-.04em;max-width:18ch;margin-top:28px}
+.cs-top .lead{font-size:20px;color:var(--mute);max-width:56ch;margin-top:20px}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;border-top:1px solid var(--line);margin-top:40px;padding-top:20px}
+.meta b{display:block;font-family:var(--mono);font-weight:400;font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.meta div{font-size:16px}
+.flag{border-radius:6px;overflow:hidden;background:var(--tint);aspect-ratio:16/9;position:relative}
+.flag img,.flag video{width:100%;height:100%;object-fit:cover}
+.cs-b{display:grid;grid-template-columns:240px 1fr;gap:16px 48px;padding:clamp(40px,6vw,72px) 0 0}
+.cs-b h2{font-family:var(--mono);font-weight:400;font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;padding-top:6px}
+.cs-b .tx p,.cs-b .tx li{font-size:19px;color:var(--ink);max-width:60ch}
+.cs-b .tx p+p{margin-top:14px}
+.cs-b .tx ul{padding-left:20px}.cs-b .tx li+li{margin-top:10px}
+.todo{padding:16px 18px;border:1px dashed var(--soft);border-radius:6px;color:var(--mute);font-size:16px;pointer-events:auto}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:clamp(40px,6vw,72px)}
+.gal figure{margin:0}
+.gal figure.w{grid-column:1/-1}
+.gal img{width:100%;border-radius:6px;cursor:zoom-in;background:var(--tint)}
+.gal figcaption,.pl figcaption{font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:8px}
+.nx{display:block;border-top:1px solid var(--line);margin-top:clamp(56px,8vw,104px);padding:40px 0 24px}
+.nx h3{font-weight:500;font-size:clamp(28px,4vw,44px);letter-spacing:-.035em;line-height:1.1;margin-top:8px}
+.nx:hover .arw{transform:translate(4px,-4px)}
+/* let's talk */
+.tk-top{display:grid;grid-template-columns:1.3fr 1fr;gap:32px 64px;align-items:center;padding:clamp(40px,6vw,80px) 0 clamp(40px,5vw,64px)}
+.tk-h{font-weight:500;font-size:clamp(38px,5.4vw,64px);line-height:1.04;letter-spacing:-.04em;margin-top:12px;max-width:14ch}
+.tk-h .it{font-size:1.2em;line-height:.8}
+.tk-top .lead{font-size:19px;color:var(--mute);max-width:46ch;margin-top:20px}
+.tk-card{border:1px solid var(--line);border-radius:8px;padding:24px;background:var(--card)}
+.tk-clock{display:flex;align-items:center;gap:10px;font-weight:500}
+.tk-clock .dot{width:9px;height:9px;border-radius:50%;background:#22A889;box-shadow:0 0 0 4px rgba(34,168,137,.15)}
+.tk-clock .dot.off{background:var(--soft);box-shadow:0 0 0 4px rgba(143,142,137,.15)}
+.tk-mail{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:17px;font-weight:500;flex-wrap:wrap}
+.tk-links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px}
+.tk-form{border-top:1px solid var(--line);padding-top:clamp(40px,5vw,64px)}
+.topics{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.topics button{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:16px;cursor:pointer;transition:border-color .2s,transform .25s var(--ease)}
+.topics button:hover{border-color:var(--soft);transform:translateY(-2px)}
+.topics button[aria-checked=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.topics b{display:block;font-weight:500;font-size:17px}
+.topics span{display:block;color:var(--mute);font-size:14px;line-height:1.4;margin-top:4px}
+.topics i{font-style:normal;font-size:22px;display:block;margin-bottom:10px}
+.tk-extra .grp{margin-top:24px}
+.tk-extra .grp>p{font-family:var(--mono);font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
+.chipset{display:flex;flex-wrap:wrap;gap:8px}
+.chipset button{border:1px solid var(--line);background:none;border-radius:999px;padding:8px 14px;font-size:15px;cursor:pointer;color:var(--mute)}
+.chipset button:hover{color:var(--ink);border-color:var(--soft)}
+.chipset button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px}
+.fields label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--mute);position:relative}
+.fields label.full{grid-column:1/-1}
+.fields input,.fields textarea{font:inherit;font-size:17px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px;resize:vertical}
+.fields input:focus,.fields textarea:focus{outline:none;border-color:var(--ink)}
+.cnt{position:absolute;right:10px;bottom:10px;font-size:11px}
+.tk-form .msg{font-size:14px;margin-top:10px}
+@media (max-width:900px){.tk-top{grid-template-columns:1fr}.topics{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.fields{grid-template-columns:1fr}}
+/* playground */
+.pl{columns:3 280px;column-gap:16px;margin-top:40px;padding:4px;overflow:hidden}
+.pl figure{break-inside:avoid;margin:0 0 16px;position:relative}
+.pl img,.pl video{width:100%;border-radius:6px;cursor:zoom-in;background:var(--tint)}
+.pl .wallcard{display:flex;flex-direction:column;justify-content:space-between;min-height:260px;padding:24px;border-radius:6px;border:1.5px solid var(--ink);background:var(--card);transition:transform .3s var(--ease)}
+.pl .wallcard:hover{transform:rotate(-1deg) translateY(-2px)}
+.pl .wallcard .big{font-family:var(--serif);font-weight:600;font-size:56px;line-height:.9}
+.pl figure.r1{transform:rotate(-.6deg)}.pl figure.r2{transform:rotate(.5deg)}
+/* fun tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.tabs button{border:1px solid var(--line);background:none;border-radius:999px;padding:8px 16px;font-size:15px;cursor:pointer;color:var(--mute);transition:all .2s}
+.tabs button:hover{color:var(--ink);border-color:var(--soft)}
+.tabs button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.tabtxt{color:var(--mute);font-size:17px;margin-top:20px;max-width:60ch;min-height:1.6em}
+.ph-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-flow:dense;gap:10px;margin-top:28px}
+.ph-grid figure{margin:0}
+.ph-grid img{width:100%;aspect-ratio:1/1;object-fit:cover;cursor:zoom-in;transition:transform .7s var(--ease)}
+.ph-grid figure.big{grid-column:span 2;grid-row:span 2}
+.ph-grid .gr{border-radius:4px}
+.ph-grid figure:hover img{transform:scale(1.045)}
+.ph-grid.anim .sq{animation:sqin .6s var(--ease) both;animation-delay:var(--d,0ms)}
+@keyframes sqin{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ph-grid.anim .sq{animation:none}}
+.tabs sup{font-family:var(--mono);font-size:10px;opacity:.6;margin-left:2px}
+.soon{display:flex;align-items:center;justify-content:center;text-align:center;aspect-ratio:1/1;border:1px dashed var(--soft);border-radius:4px;padding:24px;color:var(--mute);font-size:15px}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:300;background:rgba(250,249,246,.97);display:none;align-items:center;justify-content:center;padding:56px 72px}
+.lb.on{display:flex}
+.lb figure{margin:0;max-width:100%;max-height:100%;display:flex;flex-direction:column;align-items:center}
+.lb img,.lb video{max-width:100%;max-height:calc(100vh - 160px);border-radius:4px;box-shadow:0 30px 80px -30px rgba(32,32,30,.4)}
+.lb figcaption{margin-top:14px;font-size:15px;color:var(--mute);text-align:center}
+.lb button{position:absolute;background:var(--bg);border:1px solid var(--line);border-radius:999px;width:44px;height:44px;cursor:pointer;font-size:18px}
+.lb .x{top:16px;right:16px}.lb .pv{left:16px;top:50%}.lb .nxb{right:16px;top:50%}
+/* 404 */
+.nf{min-height:60vh;display:flex;flex-direction:column;justify-content:center}
+.nf h1{font-weight:500;font-size:clamp(40px,7vw,88px);letter-spacing:-.045em;line-height:1}
+.nf .btn{align-self:flex-start}
+.nf canvas{width:96px;height:96px;margin-bottom:24px}
+/* resume */
+.rs-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:24px 48px;margin-top:48px}
+.edu h3{font-family:var(--mono);font-weight:400;font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px}
+.edu p{font-size:17px}.edu p span{color:var(--mute)}
+.edu p+p{margin-top:10px}
+.kind{margin-top:72px}.kind h2{margin:12px 0 28px}
+.kw{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin-bottom:24px}
+.kw figure{margin:0;padding:24px;border:1px solid var(--line,#e5e5e5);border-radius:16px}
+.kw blockquote{margin:0 0 16px;font-size:17px;line-height:1.55}
+.kw figcaption b{display:block;font-weight:600}.kw figcaption span{color:var(--mute);font-size:14px}
+/* easter egg */
+#egg{position:fixed;inset:0;pointer-events:none;z-index:400}
+/* view transitions */
+::view-transition-old(root),::view-transition-new(root){animation-duration:.32s;animation-timing-function:cubic-bezier(.22,1,.36,1)}
+::view-transition-old(root){animation-name:vt-out}::view-transition-new(root){animation-name:vt-in}
+@keyframes vt-out{to{opacity:0;transform:translateY(-6px)}}@keyframes vt-in{from{opacity:0;transform:translateY(8px)}}
+::view-transition-group(hero){animation-duration:.45s;animation-timing-function:cubic-bezier(.22,1,.36,1)}
+/* responsive */
+@media (max-width:900px){
+  .hero .row{grid-template-columns:1fr;gap:12px}
+  .sh{grid-template-columns:1fr}.ab{grid-template-columns:1fr}.ab figure{max-width:420px}
+  .now{grid-template-columns:1fr 1fr}.meta{grid-template-columns:1fr 1fr}
+  .cs-b{grid-template-columns:1fr;gap:10px}.cs-b h2{padding-top:24px}
+}
+@media (max-width:700px){
+  body{font-size:17px}
+  .hero h1 .ln{display:inline;overflow:visible}.hero h1 .ln>span{display:inline}.hero h1 .ln:after{content:' '}
+  .grid{grid-template-columns:1fr}.card.full .media{aspect-ratio:4/3}
+  .xp button{grid-template-columns:1fr auto;gap:2px 12px}.xp .role{grid-column:1;grid-row:2}.xp .yr{grid-column:1;grid-row:3}.xp .pm{grid-column:2;grid-row:1/4;align-self:center}
+  .ph-grid{grid-template-columns:repeat(2,1fr);gap:6px}.gal{grid-template-columns:1fr}.edu{grid-template-columns:1fr}
+  .nav ul{gap:0}.nav ul a{padding:8px 6px;font-size:14px}.nav ul a:after{left:6px;right:6px}
+  .lb{padding:56px 12px}.lb .pv,.lb .nxb{top:auto;bottom:16px}
+}
+@media (max-width:600px){.nav .wrap{flex-wrap:wrap;height:auto;gap:4px;padding-top:14px;padding-bottom:4px}.nav nav{margin-left:-6px;width:calc(100% + 12px)}.nav ul{width:100%;overflow-x:auto;scrollbar-width:none}.nav ul::-webkit-scrollbar{display:none}.nav ul a{white-space:nowrap}}
+@media (max-width:420px){.now{grid-template-columns:1fr}}
+.wl-side h1{font-weight:500;letter-spacing:-.035em;line-height:1.05}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}.hero h1 .ln>span{transform:none}}
+.wall{display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:clamp(24px,4vw,56px);padding:clamp(36px,5vw,64px) 0 60px}
+.wl-side{position:sticky;top:100px;align-self:start}
+.wl-side p{color:var(--grey);font-size:14px;margin-top:14px}
+.wl-side .fine{font-size:12px;color:var(--soft)}
+.prompts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.prompts button,.tb{font:inherit;font-size:13px;font-weight:600;border:1.5px solid var(--ink);background:var(--card);border-radius:99px;padding:8px 14px;cursor:pointer;min-height:40px;box-shadow:3px 3px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.prompts button:hover,.tb:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.prompts button:active,.tb:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px}
+.pens{display:flex;gap:8px}
+.pens button{width:36px;height:36px;border-radius:50%;border:3px solid var(--card);box-shadow:0 0 0 1.5px var(--line);cursor:pointer}
+.pens button.on,.tb.on{box-shadow:0 0 0 2.5px var(--ink)}
+.sp2{flex:1}
+.stamps{display:flex;gap:4px}
+.stamps canvas{width:40px;height:40px;cursor:grab;border-radius:10px;background:var(--card)}
+.stamps canvas:hover{background:var(--mist)}
+.board{position:relative;height:clamp(520px,68vh,720px);border-radius:22px;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);overflow:hidden;background:#FEFEFD;background-image:linear-gradient(rgba(32,33,36,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(32,33,36,.06) 1px,transparent 1px);background-size:40px 40px;touch-action:none}
+#ink{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+.note{position:absolute;width:190px;padding:16px;font-size:14px;line-height:1.45;border-radius:4px;box-shadow:0 10px 24px -12px rgba(32,33,36,.35);pointer-events:none}
+.note b{display:block;margin-bottom:4px}
+.n-sun{background:#FFE6A8}.n-blue{background:#D9E5FF}.n-green{background:#CFF0E4}.n-pink{background:#FFD9E2}
+.compose{position:absolute;right:4%;bottom:6%;width:min(320px,88%);padding:16px;border-radius:6px;transform:rotate(1.5deg);box-shadow:0 18px 40px -16px rgba(32,33,36,.4);background:#FFE6A8;transition:background .3s}
+.compose:before{content:"";position:absolute;left:50%;top:-12px;width:90px;height:24px;transform:translateX(-50%) rotate(-3deg);background:rgba(255,255,255,.65);border:1px solid rgba(32,33,36,.08)}
+.sw{display:flex;gap:6px;margin-bottom:8px}
+.sw button{width:22px;height:22px;border-radius:50%;border:1.5px solid rgba(32,33,36,.35);cursor:pointer}
+.compose textarea,.compose input{width:100%;font:inherit;font-size:16px;background:transparent;border:0;border-bottom:1.5px dashed rgba(32,33,36,.3);padding:6px 2px;resize:none;color:var(--ink)}
+.compose textarea{height:110px;line-height:1.5}
+.compose textarea:focus,.compose input:focus{outline:none;border-bottom-color:var(--ink)}
+.acts{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.go{font:inherit;font-weight:700;font-size:14px;background:var(--ink);color:#fff;border:0;border-radius:99px;padding:10px 18px;min-height:44px;cursor:pointer}
+.msg{font-size:12px;color:var(--grey);margin-top:8px;min-height:1em}
+.placed{position:absolute;pointer-events:none;width:64px;height:64px}
+@media (max-width:760px){.wall{grid-template-columns:1fr}.wl-side{position:static}.compose{position:relative;right:auto;bottom:auto;margin:330px auto 0}.board{height:auto;min-height:620px;padding-bottom:20px}}
+
+/* film grain: edge bands + photos */
+:root{--noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.1 -.25'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.nav{background:transparent}.nav.sc{box-shadow:none}
+.edge{position:fixed;left:0;right:0;z-index:45;pointer-events:none}
+.edge::before,.edge::after{content:"";position:absolute;inset:0}
+.edge-t{top:0;height:118px}
+.edge-t::before{background:linear-gradient(var(--bg) 52%,rgba(250,249,246,.7) 72%,rgba(250,249,246,0));-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}
+.edge-t::after{background:var(--noise);opacity:.3;-webkit-mask:linear-gradient(#000 40%,transparent);mask:linear-gradient(#000 40%,transparent)}
+.edge-b{bottom:0;height:76px}
+.edge-b::before{background:linear-gradient(rgba(250,249,246,0),rgba(250,249,246,.75) 70%,var(--bg));-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);-webkit-mask:linear-gradient(transparent,#000 70%);mask:linear-gradient(transparent,#000 70%)}
+.edge-b::after{background:var(--noise);opacity:.3;-webkit-mask:linear-gradient(transparent,#000 75%);mask:linear-gradient(transparent,#000 75%)}
+.gr{display:block;position:relative;overflow:hidden;border-radius:6px;isolation:isolate}
+.gr>img{display:block;border-radius:0!important;filter:contrast(1.04) saturate(.94) sepia(.05)}
+.gr::after,.media::after{content:"";position:absolute;inset:0;background:var(--noise);background-size:180px;opacity:.24;mix-blend-mode:multiply;pointer-events:none;z-index:1}
+.media::after{opacity:.16}
+@media (prefers-reduced-transparency:reduce){.edge::before{backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media (min-width:641px) and (max-width:1024px){.ph-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.edge-t{height:128px}.edge-t::before{background:linear-gradient(var(--bg) 62%,rgba(250,249,246,.7) 80%,rgba(250,249,246,0))}}
+
+/* other side */
+.osx{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:36px}
+.osx-txt .osx-lead{color:var(--ink);font-size:clamp(20px,2vw,24px);line-height:1.5;margin:0 0 14px}
+.osx-txt p{color:var(--mute);margin:0 0 12px}
+.wyb{margin:72px 0 36px}
+.wyb-fig{position:relative;margin:0 calc(50% - 50vw);width:100vw;overflow:hidden}
+.wyb-fig img{display:block;width:100%;aspect-ratio:1512/793;object-fit:cover;object-position:70% 50%}
+.wyb-fig figcaption{position:absolute;inset:auto 0 0 0;padding:clamp(24px,5vw,72px) max(24px,calc(50vw - var(--max)/2 + 24px));background:linear-gradient(to top,rgba(20,20,18,.82),rgba(20,20,18,.45) 60%,transparent);color:#fff}
+.wyb-fig .mono{color:rgba(255,255,255,.75);margin:0 0 8px}
+.wyb-h{font-size:clamp(24px,3.6vw,44px);line-height:1.15;font-weight:600;margin:0;max-width:16em}
+.wyb-txt{max-width:720px;margin-top:28px}.wyb-txt p{color:var(--mute);margin:0 0 12px}
+@media (max-width:640px){.wyb-fig img{aspect-ratio:1/1;object-position:62% 50%}.wyb-fig figcaption{padding-top:60px}}
+.chips{position:sticky;top:72px;z-index:5;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:12px 0;margin:28px 0 8px;background:var(--bg)}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;font-size:14px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;transition:background .2s,color .2s}
+.chips a sup{font-family:var(--mono);font-size:10px;opacity:.6}
+.chips a.on,.chips a:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.off .ch{padding-top:56px;scroll-margin-top:130px}
+.off .ch header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:24px}
+.off .ch h2{font-size:clamp(22px,2.6vw,32px);max-width:22em;margin:0}
+.mas{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,20vw,260px);grid-auto-flow:dense;gap:14px}
+.mas figure{margin:0;border-radius:14px;overflow:hidden;background:var(--tint);cursor:zoom-in}
+.mas .f1{grid-column:span 2;grid-row:span 2}.mas .f2{grid-column:span 2}
+.mas img{display:block;width:100%;height:100%;object-fit:cover}
+.bw img{filter:grayscale(1) contrast(1.05);transition:filter .6s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.bw:hover img,.bw.c img{filter:none}
+.mas figure:hover img{transform:scale(1.03)}
+@media (max-width:640px){.mas{grid-template-columns:repeat(2,1fr);grid-auto-rows:42vw;gap:8px}.mas figure{border-radius:10px}.mas .f2{grid-column:span 1}.mas .f3{grid-column:span 2}.chips{top:82px}}
+.lk{margin-top:56px}.lk .mono{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;margin:0 0 12px}
+.lk-mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-bottom:36px}
+.lk-mail a{font-size:clamp(22px,3.4vw,36px);font-weight:500;letter-spacing:-.02em;color:var(--ink);text-decoration:none;background:linear-gradient(var(--accent),var(--accent)) 0 100%/0 2px no-repeat;transition:background-size .4s var(--ease)}
+.lk-mail a:hover{background-size:100% 2px}
+.ico{display:flex;flex-wrap:wrap;gap:14px}
+.ico a{position:relative;width:60px;height:60px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;color:var(--ink);background:var(--card);box-shadow:3px 3px 0 var(--ink);transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s}
+.ico svg{width:24px;height:24px;fill:currentColor}.ico svg[fill="none"]{fill:none}
+.ico a:hover{background:var(--ink);color:var(--bg);transform:translate(-2px,-3px) rotate(-6deg);box-shadow:5px 6px 0 var(--accent)}
+.ico a::after{content:attr(data-t);position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,-4px);white-space:nowrap;font-size:12px;color:var(--mute);opacity:0;transition:opacity .2s,transform .2s;pointer-events:none}
+.ico a:hover::after,.ico a:focus-visible::after{opacity:1;transform:translate(-50%,0)}
+@media (max-width:640px){.ico{gap:12px}.ico a{width:52px;height:52px}.ico a::after{opacity:1;transform:translate(-50%,0);font-size:10px;top:calc(100% + 6px)}.ico{row-gap:30px;margin-bottom:20px}}
+.kw figure{position:relative;transition:transform .35s var(--ease),box-shadow .35s,border-color .35s}
+.kw figure:hover{transform:translateY(-4px);border-color:var(--ink);box-shadow:0 18px 40px -26px rgba(0,0,0,.4)}
+.kw .kq{position:absolute;top:6px;right:18px;font-style:normal;font-size:64px;line-height:1;color:var(--accent);opacity:.25;transition:transform .5s var(--ease),opacity .3s}
+.kw figure:hover .kq{transform:translateY(-6px) rotate(-8deg);opacity:.7}
+.kw figcaption{display:flex;align-items:center;gap:12px}
+.kw .av{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:15px;color:#fff;background:linear-gradient(135deg,var(--accent),#22A889);transition:transform .5s var(--ease)}
+.kw figure:nth-child(2) .av{background:linear-gradient(135deg,#F2A93B,#E0703A)}.kw figure:nth-child(3) .av{background:linear-gradient(135deg,#22A889,#4C7CF0)}
+.kw figure:hover .av{transform:scale(1.12) rotate(-10deg)}
+.kw figcaption>span:last-child{display:flex;flex-direction:column}
+.osx-firsts{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.osx-firsts li{font-size:14px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px}
+.ss{position:relative;aspect-ratio:4/3;border-radius:22px;overflow:hidden;background:var(--tint)}
+.ss img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1s ease,transform 6s ease}
+.ss img.on{opacity:1;transform:scale(1)}
+.ss figcaption{position:absolute;left:16px;bottom:14px;z-index:2;color:#fff;font-size:13px;letter-spacing:.04em;background:rgba(32,32,30,.55);backdrop-filter:blur(6px);padding:6px 12px;border-radius:999px}
+.ss-dots{position:absolute;right:16px;bottom:18px;z-index:2;display:flex;gap:6px}
+.ss-dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.5);cursor:pointer}
+.ss-dots button.on{background:#fff;width:22px;border-radius:8px}
+.reel{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:var(--tint);border:1px solid var(--line)}.reel video{width:100%;height:100%;object-fit:contain;display:block;background:#000}@media (max-width:640px){.reel{aspect-ratio:9/16;max-width:420px;margin:0 auto}}.reel-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--dim);font-size:17px}.reel-play{width:64px;height:64px;border-radius:50%;background:var(--ink);position:relative}.reel-play:after{content:"";position:absolute;left:26px;top:20px;border-left:18px solid var(--bg);border-top:12px solid transparent;border-bottom:12px solid transparent}.rs-pdfs{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}.wy-fig{margin:0;border-radius:22px;overflow:hidden}.wy-fig img{width:100%;display:block}
+@media (max-width:640px){.tl{padding-top:6px;padding-bottom:6px}}
+.msn{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.msn>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.msn h3{font-size:19px;margin:0 0 4px;font-weight:600}
+.msn h3 i{font-style:normal;color:var(--blue,#4C7CF0)}
+.msn ul{list-style:none;padding:0;margin:12px 0 0}
+.msn li{padding:10px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45;color:var(--mute)}
+.msn li b{display:block;color:var(--ink);font-weight:600}
+@media (max-width:1000px){.msn{grid-template-columns:1fr 1fr}.osx{grid-template-columns:1fr}}
+@media (max-width:560px){.msn{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.ss img{transition:none;transform:none}}
+/* about photo marquee */
+.amq{width:100vw;margin:48px 0 0 calc(50% - 50vw);overflow:hidden;padding:18px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.amq-t{display:flex;gap:18px;width:max-content;animation:amq 70s linear infinite}
+.amq:hover .amq-t{animation-play-state:paused}
+.amq figure{margin:0;flex:none;transition:transform .5s var(--ease)}
+.amq img{height:clamp(190px,24vw,320px);width:auto;display:block;cursor:zoom-in}
+.amq .gr{border-radius:6px;box-shadow:0 10px 24px -14px rgba(32,32,30,.45)}
+.amq .r0{transform:rotate(-2deg)}.amq .r1{transform:rotate(1.5deg) translateY(10px)}.amq .r2{transform:rotate(-1deg) translateY(-6px)}.amq .r3{transform:rotate(2.2deg)}
+.amq figure:hover{transform:rotate(0) scale(1.04);z-index:2}
+@keyframes amq{to{transform:translateX(calc(-50% - 9px))}}
+@media (prefers-reduced-motion:reduce){.amq-t{animation:none}.amq{overflow-x:auto}}
+:root{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='linear' slope='2.2' intercept='-.6'/%3E%3CfeFuncG type='linear' slope='2.2' intercept='-.6'/%3E%3CfeFuncB type='linear' slope='2.2' intercept='-.6'/%3E%3CfeFuncA type='linear' slope='0' intercept='1'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E")}
+.gr::after{background:var(--grain);background-size:160px;opacity:.36;mix-blend-mode:overlay}
+.gr::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;display:none;}
+.gr>img{filter:none}
+.media::after{background:var(--grain);background-size:160px;opacity:.28;mix-blend-mode:overlay}
+/* fun one-liner */
+.fq{font-family:var(--serif);font-weight:600;color:var(--accent);font-size:clamp(22px,2.4vw,30px);line-height:1.2;max-width:34ch;margin-top:20px;transform:rotate(-1.2deg);transform-origin:left}
+.av{position:relative;width:78px;height:78px;flex:none}
+.av svg{position:absolute;inset:0;width:100%;height:100%;animation:avspin 16s linear infinite;overflow:visible}
+.av text{font-family:var(--mono);font-size:9.6px;letter-spacing:.02em;fill:var(--ink);text-transform:uppercase}
+.av img{position:absolute;left:15px;top:15px;width:48px;height:48px;border-radius:50%;object-fit:cover;filter:grayscale(1) contrast(1.1);opacity:0;transition:opacity .7s ease;box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--ink)}
+.av img.on{opacity:1}
+@keyframes avspin{to{transform:rotate(360deg)}}
+.cup{position:absolute;right:0;top:clamp(20px,3vw,44px);width:clamp(200px,22vw,290px);opacity:0;transform:translateY(18px) rotate(1deg);transition:opacity .8s var(--ease) .45s,transform .8s var(--ease) .45s}
+.hero.in .cup{opacity:1;transform:none}
+.cup img{width:100%;display:block;-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent);filter:drop-shadow(0 14px 18px rgba(32,32,30,.16));transition:transform .5s var(--ease);transform-origin:50% 90%}
+.cup:hover img{transform:rotate(-2.5deg) scale(1.02)}
+.cup .quip{font-family:var(--serif);font-weight:600;color:var(--accent);font-size:clamp(18px,1.6vw,21px);line-height:1.22;max-width:none;margin-top:-8px;transform:rotate(-2deg);position:relative}
+@media (max-width:820px){.hero .row{max-width:none}.cup{position:relative;top:auto;right:auto;width:auto;margin-top:28px;display:grid;grid-template-columns:clamp(140px,30vw,230px) 1fr;gap:16px;align-items:end;max-width:560px}.cup .quip{margin:0 0 24px;font-size:19px}}
+@media (prefers-reduced-motion:reduce){.av svg{animation:none}}
+
+/* round 3: blob photo, floaters, gallery video, documentary */
+.ab figure.blob{position:relative;aspect-ratio:1;max-width:520px;width:100%;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='31,6 69,6 94,31 94,69 69,94 31,94 6,69 6,31' fill='%23000' stroke='%23000' stroke-width='11' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='31,6 69,6 94,31 94,69 69,94 31,94 6,69 6,31' fill='%23000' stroke='%23000' stroke-width='11' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% 100% no-repeat;animation:blobspin 40s linear infinite}
+.ab figure.blob img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 22%;border-radius:0;opacity:0;transition:opacity 1.1s var(--ease),transform 6s linear;transform:scale(1.06);animation:blobspin 40s linear infinite reverse}
+.ab figure.blob img.on{opacity:1;transform:scale(1)}
+@keyframes blobspin{to{rotate:360deg}}
+@media (prefers-reduced-motion:reduce){.ab figure.blob,.ab figure.blob img{animation:none}}
+.ab figure.blob::after{content:"";position:absolute;inset:0;background:var(--grain);background-size:160px;opacity:.36;mix-blend-mode:overlay;pointer-events:none;z-index:2}
+.ct,.tk-top{position:relative}
+.flo{position:absolute;top:0;bottom:0;right:0;width:46%;pointer-events:none;z-index:0}
+.ct>*:not(.flo),.tk-top>*:not(.flo){position:relative;z-index:1}
+.flo canvas{position:absolute;width:var(--z);height:var(--z);margin:calc(var(--z)/-2);animation:bob var(--t) ease-in-out infinite alternate;will-change:transform}
+@keyframes bob{from{translate:0 -6px}to{translate:0 8px}}
+@media (max-width:760px){.flo{display:none}}
+@media (prefers-reduced-motion:reduce){.flo canvas{animation:none}}
+.gal figure.vid{grid-column:span 1}.gal figure.vid video{width:100%;max-height:80vh;aspect-ratio:9/16;object-fit:cover;background:#111;border-radius:6px;display:block}
+.sq.doc{position:relative;background:#202124;cursor:pointer;border:0;padding:0;display:block;overflow:hidden}
+.sq.doc img{opacity:.55}.sq.doc i{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;color:#fff;font-size:44px}
+.docbox{position:fixed;inset:0;background:rgba(20,20,22,.86);z-index:300;display:grid;place-items:center;padding:4vw}
+.docbox iframe{width:min(1100px,92vw);aspect-ratio:16/9;border:0;border-radius:8px;background:#000}
+.docbox button{position:absolute;top:18px;right:22px;background:#fff;border:0;border-radius:99px;width:40px;height:40px;font-size:20px;cursor:pointer}
+.ct .it,.tk-h .it{font-family:inherit;font-weight:inherit;font-size:1em;line-height:inherit;letter-spacing:inherit;color:var(--accent)}
+.close{font-family:inherit!important;font-weight:500!important;font-size:22px!important;letter-spacing:-.01em;color:var(--ink)!important}
+
+.hero h1 .bold{font-weight:300;color:var(--accent);position:relative;display:inline-block;animation:bolden 4.2s var(--ease) 1.4s infinite}
+.hero h1 .bold:after{content:"";position:absolute;left:0;right:0;bottom:.02em;height:.09em;border-radius:9px;background:var(--accent);transform:scaleX(0);transform-origin:left;animation:bline 4.2s var(--ease) 1.4s infinite}
+@keyframes bolden{0%,8%{font-weight:300;letter-spacing:-.04em}28%,78%{font-weight:800;letter-spacing:-.02em}96%,100%{font-weight:300;letter-spacing:-.04em}}
+@keyframes bline{0%,18%{transform:scaleX(0)}34%,76%{transform:scaleX(1);transform-origin:left}77%{transform-origin:right}94%,100%{transform:scaleX(0);transform-origin:right}}
+@media (prefers-reduced-motion:reduce){.hero h1 .bold{font-weight:800}}
+.cs-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:16px 32px;flex-wrap:wrap}.cs-hd h1{flex:1 1 420px}.cs-hd .be-btn{flex:none;margin-bottom:8px;background:#0057FF;color:#fff}.cs-hd .be-btn:hover{background:#0047d1}
+</style></head>
+<body><div class="edge edge-t" aria-hidden="true"></div><div class="edge edge-b" aria-hidden="true"></div>
+<a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>
+<header class="nav" id="nav"><div class="wrap">
+  <a class="wm" href="#work" id="wm" aria-label="RENO, home">REN<canvas class="o" aria-hidden="true"></canvas></a>
+  <nav aria-label="Main"><ul>
+    <li><a href="#work" data-p="home">Work</a></li>
+    <li><a href="#about" data-p="about">About</a></li>
+    <li><a href="#fun" data-p="fun">Fun</a></li>
+    <li><a href="#wall" data-p="wall" class="talk">Let's talk <span class="arw">↗</span></a></li>
+  </ul></nav>
+</div></header>
+
+<main id="main" tabindex="-1">
+<!-- ===== HOME ===== -->
+<section id="p-home">
+  <div class="wrap">
+    <div class="hero" id="hero">
+      <p class="hi">Hey, I'm Reno 👋</p>
+      <h1><span class="ln"><span>Content is all around the world.</span></span><span class="ln"><span>I make it <b class="bold" aria-label="bold">bold</b>,</span></span><span class="ln"><span>so more things get sold.</span></span></h1>
+      <div class="row">
+        <p>A designer in India, trying to blend communication and technology and turn ideas into visual stories across <span class="hw" tabindex="0">screens<img src="img/fc-scam1992.jpg" alt=""></span>, <span class="hw" tabindex="0">paper<img src="img/wusca-2025.jpg" alt=""></span> and everything in between.</p>
+        <div><p>Occasionally <span class="hw" tabindex="0">teaching<img src="img/teach-1.jpg" alt=""></span>. Constantly learning. Currently curious about what AI can do for creativity.</p>
+        <div class="links"><a class="tl" href="#work" data-scroll="work">Explore my work <span class="arw dn">↓</span></a><a class="tl" href="#about">A little about me <span class="arw">↗</span></a></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" id="work"><div class="wrap">
+    <div class="sh rv"><h2>Things I've worked on.</h2><p>A selection of projects across brands, industries and mediums. Each one came with a different problem to figure out.</p></div>
+    <div class="grid" id="grid"></div>
+  </div></div>
+
+  <div class="sec" id="reel"><div class="wrap">
+    <div class="sh rv"><h2>Showreel.</h2><p>A quick look at the work in motion.</p></div>
+    <div class="reel rv" data-reel><video controls playsinline preload="none" poster="loops/reel-16x9.jpg" src="loops/reel-16x9.mp4" aria-label="Reno K showreel"></video></div>
+  </div></div>
+
+  <div class="sec"><div class="wrap ab">
+    <figure class="rv blob" data-blob aria-label="Photos of Reno"><img src="img/blob/b1.jpg" alt="Reno on a cable car in Singapore" class="on"><img src="img/blob/b2.jpg" alt="Reno at the Global Future Forum in Malaysia" loading="lazy"><img src="img/blob/b3.jpg" alt="Reno with arms folded" loading="lazy"><img src="img/blob/b5.jpg" alt="Reno, mirror selfie" loading="lazy"><img src="img/blob/b4.jpg" alt="Reno on a yellow background" loading="lazy"></figure>
+    <div class="rv">
+      <h2 class="h2x">A little more about the person behind the pixels.</h2>
+      <div class="prose">
+        <p class="first">Hi, I'm Reno.</p>
+        <p>I've always been fascinated by how the same idea can feel completely different depending on how you present it.</p>
+        <p>That curiosity has taken me through advertising, publishing, cinema, news, international education and the occasional classroom.</p>
+      </div>
+      <p class="close">Still curious. Still figuring things out.</p>
+      <a class="tl" href="#about" style="display:inline-block;margin-top:20px">More about me <span class="arw">↗</span></a>
+    </div>
+  </div></div>
+
+  <div class="sec"><div class="wrap">
+    <div class="sh rv"><h2>Places I've learned a thing or two.</h2><p></p></div>
+    <ul class="xp rv" data-xp></ul>
+    <div class="xp-foot"><span class="mono">Tap a row for details</span><a class="tl" href="#resume">Download my résumé <span class="arw">↗</span></a></div>
+  </div></div>
+
+  <div class="sec"><div class="wrap">
+    <div class="sh rv"><h2>Currently.</h2><p></p></div>
+    <dl class="now rv" data-now></dl>
+  </div></div>
+
+  <div class="sec" data-contact></div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="p-about"><div class="wrap pg">
+  <p class="mono">About</p>
+  <h1 style="margin-top:12px;max-width:18ch">A little more about the person behind the pixels.</h1>
+  <div class="amq" aria-label="Photos of Reno"><div class="amq-t"><figure class="r0 bw"><img src="img/about/me-01.jpg" alt="" loading="lazy" data-cap=""></figure><figure class="r1 bw"><img src="img/fun-whiteshirt.jpg" alt="" loading="lazy" data-cap=""></figure><figure class="r2 bw"><img src="img/about/me-02.jpg" alt="" loading="lazy" data-cap=""></figure><figure class="r3 bw"><img src="img/me-dp.jpg" alt="" loading="lazy" data-cap=""></figure><figure class="r0 bw"><img src="img/about/me-03.jpg" alt="" loading="lazy" data-cap=""></figure><figure class="r1 bw"><img src="img/about/me-10.jpg" alt="" loading="lazy" data-cap=""></figure><figure class="r0 bw"><img src="img/about/me-11.jpg" alt="" loading="lazy" data-cap=""></figure><figure class="r0 bw"><img src="img/about/me-01.jpg" alt="" loading="lazy" data-cap=""></figure><figure class="r1 bw"><img src="img/fun-whiteshirt.jpg" alt="" loading="lazy" data-cap=""></figure><figure class="r2 bw"><img src="img/about/me-02.jpg" alt="" loading="lazy" data-cap=""></figure><figure class="r3 bw"><img src="img/me-dp.jpg" alt="" loading="lazy" data-cap=""></figure><figure class="r0 bw"><img src="img/about/me-03.jpg" alt="" loading="lazy" data-cap=""></figure><figure class="r1 bw"><img src="img/about/me-10.jpg" alt="" loading="lazy" data-cap=""></figure><figure class="r0 bw"><img src="img/about/me-11.jpg" alt="" loading="lazy" data-cap=""></figure></div></div>
+  <div class="ab ab-pg" style="margin-top:48px">
+    <figure class="rv"><img src="img/me-about.jpg" alt="Reno smiling in a cable car in Singapore" loading="lazy"><figcaption class="mono">Singapore, on a cable car</figcaption></figure>
+    <div class="prose rv">
+      <p class="first">Hi, I'm Reno.</p>
+      <p>I've always been fascinated by how the same idea can feel completely different depending on how you present it.</p>
+      <p>That curiosity has taken me through advertising, publishing, cinema, news, international education and the occasional classroom.</p>
+      <p>Over the years, I've designed everything from a social media post that needed to go live immediately to publications that required weeks of careful thinking.</p>
+      <p>Somewhere along the way, I realised that the part I enjoy most is figuring out what really needs to be said, and finding a way to make someone pay attention.</p>
+      <p>I do design. More than that, I love bringing notions to visuals.</p>
+      <p>These days, I'm exploring how design, storytelling and artificial intelligence can work together, while keeping human judgement at the centre of the process.</p>
+      <p>I also teach. There's something wonderfully humbling about explaining a design decision to someone who keeps asking why.</p>
+      <p class="close">Still curious. Still figuring things out.</p>
+    </div>
+  </div>
+  <div class="sec" style="margin-top:72px;padding-bottom:0">
+    <div class="sh rv"><h2>Places I've learned a thing or two.</h2><p></p></div>
+    <ul class="xp rv" data-xp></ul>
+    <div class="edu rv" data-edu></div>
+    <div class="kind rv" data-kind></div>
+  </div>
+  <div class="sec" style="margin-top:72px;padding-bottom:0">
+    <div class="sh rv"><h2 style="font-weight:700">On purpose.</h2><p></p></div>
+    <div class="osx rv">
+      <div class="osx-txt">
+        <p class="osx-lead">I'm the first graduate in my bloodline, the first to do a postgraduate degree, and the first to travel and speak on stages. It took us almost three generations.</p>
+        <p>I've always been curious about why it takes that long. And I see the same story in almost every family I meet across India.</p>
+        <p>So I'm on a mission to change it: to spread education and awareness, to build skills, to mentor, and to help people keep learning instead of staying in one place. I care just as much about nature and sustainability. Here's some of what I've been doing.</p>
+      </div>
+      <figure class="ss" data-ss aria-label="Photos from teaching, mentoring and speaking"><img src="img/fun/stage-gff.jpg" alt="Global Future Forum, Malaysia" data-c="Global Future Forum, Malaysia" class=on loading="lazy"><img src="img/teach-2.jpg" alt="Teaching design" data-c="Teaching design" loading="lazy"><img src="img/os/book-handover.jpg" alt="The Fairtrade NAPP book I designed, released at Unpacking Sustainability" data-c="The Fairtrade NAPP book I designed, released at Unpacking Sustainability" loading="lazy"><img src="img/fun/stage-104.jpg" alt="Panel at GFF, Kuala Lumpur" data-c="Panel at GFF, Kuala Lumpur" loading="lazy"><img src="img/teach-1.jpg" alt="Design session, IIT Madras" data-c="Design session, IIT Madras" loading="lazy"><img src="img/fun/stage-107.jpg" alt="Crew at TEDxNapier Bridge" data-c="Crew at TEDxNapier Bridge" loading="lazy"><img src="img/teach-4.jpg" alt="Lecture hall, IIT Madras" data-c="Lecture hall, IIT Madras" loading="lazy"><img src="img/fun/stage-108.jpg" alt="Before the doors open, TEDxNapier Bridge" data-c="Before the doors open, TEDxNapier Bridge" loading="lazy"><img src="img/tedx-stage.jpg" alt="Countdown 2025, an evening on climate action" data-c="Countdown 2025, an evening on climate action" loading="lazy"><figcaption></figcaption><div class="ss-dots"></div></figure>
+    </div>
+    <div class="msn rv"><div><h3>To <i>educate</i></h3><ul><li><b>Teach For India</b>Primary classrooms in North Chennai, with lessons rooted in the children's own culture.</li><li><b>Chennai Photo Biennale</b>Photography workshops so government school students tell their own stories.</li><li><b>IIT Madras</b>Design and design tools, taught through hands-on projects.</li></ul></div><div><h3>To <i>mentor</i></h3><ul><li><b>Foundation For Excellence</b>Mentoring engineering students from low-income families. Outstanding Mentor, 2024-25.</li><li><b>IDP Education</b>Hosted a Community of Practice where colleagues learn from each other.</li></ul></div><div><h3>For a <i>cause</i></h3><ul><li><b>Global Future Forum, Malaysia</b>On stage in 2025, on why education and awareness come first.</li><li><b>NalandaWay and PMI</b>Volunteer design for scholars and for PMI's Pune Deccan and Chennai chapters.</li></ul></div><div><h3>For <i>nature</i></h3><ul><li><b>Unpacking Sustainability</b>Student Coordinator for the MSSW x Fairtrade NAPP national conference, 2025. I also made its posters (<a href="img/os/us-poster-1.jpg" target="_blank" rel="noopener">1</a>, <a href="img/os/us-poster-2.jpg" target="_blank" rel="noopener">2</a>) and designed the Fairtrade NAPP book released there.</li><li><b>TEDxNapier Bridge</b>Crew for Countdown 2025, an evening on climate action.</li><li><b>Sirumalai and social enterprises</b>Field work in two villages, and lessons from Tula, Aravind Eye Care, Vaahaa and more.</li></ul></div></div>
+    <p class="rv" style="margin-top:28px"><a class="tl" href="pdf/Reno-K_Teaching-and-community.pdf" target="_blank" rel="noopener">Know more: Teaching &amp; community PDF <span class="arw">↗</span></a></p>
+    <div class="wyb rv"><figure class="wyb-fig"><img src="img/os/wyrl-lead.jpg" alt="Reno leading a team meeting at Wyrl" loading="lazy"><figcaption><p class="wyb-h">Heads: Wyrl India</p></figcaption></figure>
+    <div class="wyb-txt"><p>Wyrl India is an independent creative and communications collective in Chennai. I lead the show: for each brief we bring together writers, designers, filmmakers, photographers and producers, then build brands, make films, run campaigns and create experiences across India.</p><p><a class="tl" href="https://wyrl.in" target="_blank" rel="noopener">Visit wyrl.in <span class="arw">↗</span></a></p></div></div>
+  </div>
+  <div class="sec" style="margin-top:72px;padding-bottom:0">
+    <div class="sh rv"><h2>Currently.</h2><p></p></div>
+    <dl class="now rv" data-now></dl>
+  </div>
+</div></section>
+
+<!-- ===== FUN ===== -->
+<section id="p-fun"><div class="wrap pg">
+  <p class="mono">Fun</p>
+  <h1 style="margin-top:12px">Off the clock.</h1>
+  <p class="lead">Places, food, classrooms, stages, nature and pets. The parts of life that end up in the work anyway. Hover over a photo (or scroll past it on a phone) to bring back its colour.</p>
+  <nav class="chips" id="tabs" aria-label="Photo albums"></nav>
+  <p class="tabtxt" id="tabtxt"></p>
+  <div class="off" id="ph"></div>
+</div></section>
+
+<!-- ===== RESUME ===== -->
+<section id="p-resume"><div class="wrap pg">
+  <div class="rs-top"><div><p class="mono">Résumé</p><h1 style="margin-top:12px">The short version.</h1></div>
+  <div class="rs-pdfs"><a class="btn" href="Reno_K_Resume.pdf" target="_blank" rel="noopener" style="margin-top:0">Open the PDF <span class="arw">↗</span></a><a class="tl" href="pdf/Reno-K_Portfolio-2026.pdf" target="_blank" rel="noopener">Work portfolio PDF <span class="arw">↗</span></a><a class="tl" href="pdf/Reno-K_Teaching-and-community.pdf" target="_blank" rel="noopener">Teaching &amp; community PDF <span class="arw">↗</span></a></div></div>
+  <div class="sec" style="margin-top:48px;padding-top:0;border:0"><ul class="xp" data-xp></ul><div class="edu" data-edu></div><div class="kind" data-kind></div></div>
+</div></section>
+
+<!-- ===== WRITE TO ME ===== -->
+<section id="p-wall"><div class="wrap">
+ <div class="tk-top">
+  <div>
+   <p class="mono">Let's talk</p>
+   <h1 class="tk-h">Have something <span class="it">interesting</span> in mind?</h1>
+   <p class="lead">A project, a collaboration, a design question or just a good conversation. I'd love to hear from you.</p>
+  </div>
+  <aside class="tk-card" aria-label="Contact details">
+   <div class="tk-clock"><span class="dot" id="tkdot"></span><span id="tktime">India</span></div>
+   <p class="dim" id="tkmood" style="font-size:15px;margin-top:2px"></p>
+   <div class="tk-mail"><a href="mailto:knowingreno@gmail.com">knowingreno@gmail.com</a><button class="tb" id="cpmail">Copy</button></div>
+   <div class="tk-links"><a class="tl" href="https://www.linkedin.com/in/hustlereno/" target="_blank" rel="noopener">LinkedIn <span class="arw">↗</span></a><a class="tl" href="https://www.behance.net/renorj" target="_blank" rel="noopener">Behance <span class="arw">↗</span></a><a class="tl" href="https://www.instagram.com/hustlereno/" target="_blank" rel="noopener">Instagram <span class="arw">↗</span></a><a class="tl" href="https://www.upwork.com/freelancers/~015cb8733eaa23d8a8" target="_blank" rel="noopener">Upwork <span class="arw">↗</span></a><a class="tl" href="#resume">Résumé <span class="arw">↗</span></a><a class="tl" href="pdf/Reno-K_Portfolio-2026.pdf" target="_blank" rel="noopener">Portfolio PDF <span class="arw">↗</span></a><a class="tl" href="pdf/Reno-K_Teaching-and-community.pdf" target="_blank" rel="noopener">Teaching &amp; community PDF <span class="arw">↗</span></a></div>
+   <p class="mono" style="margin-top:16px">Open to senior roles in the UK, Malaysia, Singapore or remote.</p>
+  </aside>
+ </div>
+
+ <div class="tk-form" id="tkf">
+  <h2 class="h2x" style="font-size:clamp(24px,3vw,32px)">1. What's it about?</h2>
+  <div class="topics" id="topics" role="radiogroup" aria-label="Topic"></div>
+  <div class="tk-extra" id="tkextra"></div>
+  <h2 class="h2x" style="font-size:clamp(24px,3vw,32px);margin-top:40px">2. Tell me a little more.</h2>
+  <div class="fields">
+   <label>Your name<input id="tkname" maxlength="80" autocomplete="name"></label>
+   <label>Your email, so I can reply<input id="tkemail" type="email" maxlength="120" autocomplete="email"></label>
+   <label class="full">Message<textarea id="tkmsg" maxlength="1500" rows="6" placeholder="Hi Reno,"></textarea><span class="mono cnt" id="tkcnt">0 / 1500</span></label>
+   <label class="full">A link, if you have one (brief, website, deck)<input id="tklink" type="url" maxlength="300" placeholder="https://"></label>
+  </div>
+  <div class="acts" style="margin-top:20px"><button class="go" id="tksend">Send it <span class="arw">↗</span></button><button class="tb" id="tkcopy">Copy my message</button></div>
+  <p class="msg" id="tkout" aria-live="polite"></p>
+  <p class="mono" style="margin-top:6px">Sending opens your email app with everything filled in. Your draft is saved on this device until you send it.</p>
+ </div>
+
+ <h2 class="h2x" style="margin-top:clamp(56px,8vw,96px);margin-bottom:0">Or leave something on my wall.</h2>
+ <div class="wall">
+  <div class="wl-side">
+    <h3 style="font-weight:500;font-size:22px;letter-spacing:-.02em">Write to me.</h3>
+    <p>This is my wall. Leave a wish, a bad pun, a project idea or a doodle. I read every single one.</p>
+    <div class="prompts" id="prompts"></div>
+    <p class="fine">Sending opens your email app with your note filled in, addressed to knowingreno@gmail.com. Want to send your doodle too? Tap "Copy doodle" and paste it into the email.</p>
+  </div>
+  <div>
+    <div class="tools" id="tools">
+      <div class="pens" id="pens"></div>
+      <button data-t="erase" class="tb">Eraser</button>
+      <button data-t="clear" class="tb">Clear</button>
+      <span class="sp2"></span>
+      <div class="stamps" id="stamps"></div>
+    </div>
+    <div class="board" id="board">
+      <canvas id="ink"></canvas>
+      <div class="note n-sun" style="left:4%;top:7%;transform:rotate(-4deg)"><b>Hi, it's Reno</b>Write something on the note, draw on the board, then hit send.</div>
+      <div class="compose" id="compose">
+        <div class="sw" id="sw"></div>
+        <textarea id="wish" maxlength="600" placeholder="Dear Reno, I wish…" aria-label="Your note"></textarea>
+        <input id="from" maxlength="60" placeholder="Your name (optional)" aria-label="Your name">
+        <div class="acts"><button class="go" id="send">Send to Reno</button><button class="tb" id="copy">Copy doodle</button></div>
+        <p class="msg" id="msg" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</div></div>
+</section>
+
+<!-- ===== CASE STUDY ===== -->
+<section id="p-case"><div class="wrap" id="cs"></div></section>
+
+<!-- ===== 404 ===== -->
+<section id="p-404"><div class="wrap nf">
+  <canvas id="nfo" aria-hidden="true"></canvas>
+  <p class="mono">404</p>
+  <h1 style="margin-top:12px">This page wandered off.</h1>
+  <p class="lead" style="font-size:19px;color:var(--mute);margin-top:16px;max-width:44ch">It might have been moved, renamed or never existed. The work is still where I left it.</p>
+  <a class="btn" href="#work">Back to the work <span class="arw">↗</span></a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>Made with curiosity, a few too many iterations, and a little help from AI.</span>
+  <span>© Reno K. <span id="yr"></span></span>
+  <button id="top">Back to top ↑</button>
+</div></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="x" aria-label="Close">✕</button><button class="pv" aria-label="Previous">←</button><figure id="lbf"></figure><button class="nxb" aria-label="Next">→</button></div>
+<canvas id="egg" aria-hidden="true"></canvas>
+<script>
+/* =====================================================================
+   SITE DATA: edit everything here. To swap an image or video, drop the
+   file in img/ or loops/ and change its path below. Nothing else to touch.
+   ===================================================================== */
+const PROJECTS=[
+ {id:'pmi',org:'PMI San Francisco Bay Area',agency:'Netrocon Digital',be:136272897,title:'One brand standard, in every size.',
+  desc:'Keeping the Project Management Institute\'s brand standards consistent across every post, size and format for its San Francisco Bay Area chapter.',
+  disc:['Brand Standards','Social Media','Templates'],year:'2020 – 21',layout:'full',
+  media:{video:'loops/pmi-bay-area-2.mp4',poster:'loops/pmi-bay-area-2.jpg'},
+  context:['The Project Management Institute is a global organisation with chapters around the world. Its brand has looked the same for years and thousands of people work with it every day. For the San Francisco Bay Area chapter, only the imagery changes.'],
+  challenge:['Every piece had to follow PMI\'s brand guidelines to the letter, at US market standards, in every ratio and at every scale of production.'],
+  role:['Graphic Designer, through Netrocon Digital.'],
+  approach:['Learned the brand guidelines inside out, then applied them to every format, from feed posts to banners and stories.','Built templates so the standards held in every size, whoever used them.','Covered events, mentorship and community moments, all inside the same system.'],
+  learned:['This was early in my design career, and my first time designing to US market standards. I had no idea how particular, how clean and how consistent a big organisation like PMI would be.','Getting into it was a huge opportunity. I learned everything from brand guidelines to the standards that have to be followed at that level. It felt new, very different from the Indian market, and it was engaging, challenging and one of my best experiences.'],
+  gallery:[['img/pmi-q01.jpg','Best project leader'],['img/pmi-q02.jpg','Communicate with confidence'],['img/pmi-q03.jpg','Join one of the largest chapters'],['img/pmi-q04.jpg','Women in project management roundtable'],['img/pmi-q10.jpg','The greater luxury'],['img/pmi-q06.jpg','Speak your way to success'],['img/pmi-q07.jpg','Clear communication'],['img/pmi-q08.jpg','Set realistic goals'],['img/pmi-q09.jpg','One day to go'],['img/pmi-q11.jpg','Women\'s Day'],['img/pmi-q05.jpg','Calling all project leaders']]},
+ {id:'sun-news',org:'Sun News',agency:'TING (ting.in)',be:136645463,title:'Where spontaneity met creativity.',
+  desc:'Social, YouTube and on-air visuals for one of the biggest Tamil news channels: live templates, data cards, sports and cinema cards, thumbnails and motion.',
+  disc:['Information Design','Social Media','Motion'],year:'2021 – 22',layout:'half',
+  media:{video:'loops/sun-news.mp4',poster:'loops/sun-news.jpg'},
+  context:['Sun News is a massive Tamil news channel. I was assigned to its digital team, designing for Facebook, Instagram and YouTube, and at times for the channel itself.'],
+  challenge:['When a story breaks, the post has to go out while it still matters: readable at a glance and true to the facts. And it has to look like Sun News. A brand that big has its own standards, from the boldness to the colours and the tone, and everything that goes out has to stand on them.'],
+  role:['Lead Graphic Designer through TING, September 2021 to May 2022, on-site in the Sun News newsroom.'],
+  approach:['Ready-to-fill templates for big moments, so the minute the government announced the budget or results came in, the posts were ready to go.','Data cards that carry a lot of information in one frame: big numbers, bold key lines and the right picture.','Sports and cinema cards for the fans.','YouTube thumbnails and channel milestones.'],
+  decisions:['The posts reached millions of viewers. I still remember people in the comments praising the admin for the designs, and those posters bringing people together are some of my fondest memories.'],
+  learned:['Designers often want everything minimal and global. But a channel stands on its own. Sun News stands for Tamil culture: its colours, its legacy and its way of putting huge ideas together in one format.','In news, one picture often has to carry a lot of data. At first, so much content on one page felt wrong to me. I thought it would not work. It worked. I learned how big the numbers should be, which lines to make bold and why, which images to use and which to leave out, and how careful you have to be with anything that goes out to the public.'],
+  gallery:[['img/sn-5m.jpg','5 million YouTube subscribers'],['img/sn-stalin-bday.jpg','Chief Minister\'s birthday special'],['img/sn-do-and-die.jpg','Quote card: Do and die'],['img/sn-rahul-tn.jpg','Rahul and Tamil Nadu'],['img/sn-tamil-paper.jpg','Newspaper-style political card'],['img/sn-neet.jpg','NEET debate card'],['img/sn-budget-live.jpg','Budget 2022–23 live coverage'],['img/sn-tn-map.jpg','District map explainer'],['img/sn-dhonism.jpg','17 Years of Dhonism'],['img/sn-king-kohli.jpg','King Kohli: 100 Tests'],['img/sn-ashes-story.jpg','Kutty Story: how the Ashes got its name'],['img/sn-abd-360.jpg','AB de Villiers tribute'],['img/sn-ratan-tata.jpg','Ratan Tata birthday tribute'],['img/sn-master.jpg','Cinema calendar'],['img/sn-kgf-beast.jpg','KGF and Beast release clash'],['img/sn-internet-minute.jpg','What happens in one internet minute, 2021'],['img/sn-elephants.jpg','Save Elephants data story']]},
+ {id:'film-companion',org:'Film Companion',be:136272435,title:'A little more cinema in your feed.',
+  desc:'FC Gold and Hotlist creatives for Film Companion, made at the speed of the reviews.',
+  disc:['Editorial Design','Social Media','Entertainment'],year:'2020 – 21',layout:'half',
+  media:{video:'loops/film-companion.mp4',poster:'loops/film-companion.jpg'},
+  context:['Film Companion is a Mumbai film brand started by Anupama Chopra. It has a big, diverse team across India, with a representative in each state, all coming together as one Film Companion.'],
+  role:['Graphic Design Intern, December 2020 to February 2021, working with lead graphic designer Kimberly, who set the templates.'],
+  approach:['The moment a review or story went up, we found the pictures, put them together nicely and sent them out, mail after mail.'],
+  learned:['I am happy to have designed FC Gold creatives, to have been part of the Hotlist 2021, and to have worked with such a large crew. Timing mattered most, so I learned to get things done, quickly and well.'],
+  gallery:[['loops/fc-fathers.mp4','Fathers who rocked Tamil cinema, in motion','v','loops/fc-fathers.jpg'],['img/fc-p02.jpg','FC Gold: Panchayat'],['img/fc-p03.jpg','FC Gold: Scam 1992'],['img/fc-p04.jpg','FC Gold: C U Soon'],['img/fc-p05.jpg','FC Gold: Churails'],['img/fc-p06.jpg','FC Gold: Uma Maheswara Ugra Roopasya'],['img/fc-p07.jpg','FC Gold: Varane Avashyamund'],['img/fc-p08.jpg','Review card: The Great Indian Kitchen'],['img/fc-p09.jpg','Review card: Krack'],['img/fc-p10.jpg','Hotlist 2021']]},
+ {id:'sabr-space',org:'The Sabr Space',title:'Little reminders, big sabr.',
+  desc:'My own brand for young Muslims in India: reminders from the Qur\'an and sunnah on Instagram, gentle faceless scenes, reels, a website with a shop, and small things to hold.',
+  disc:['Brand Identity','Reels','Website & Shop'],year:'2026',layout:'full',
+  media:{video:'loops/sabr-space.mp4',poster:'loops/sabr-space.jpg'},
+  context:['The Sabr Space is a brand I started for young Muslims in India. Sabr means patience. It shares short reminders from the Qur\'an and sunnah on Instagram (@sabrspace.in), with one theme each week: career, patience, relationships, anger, discipline, essentials and stories.'],
+  challenge:['Faith content has to feel warm, calm and true. Every figure stays faceless, and a verse or hadith is always shown whole, exactly as it is.'],
+  role:['My own brand: brand, art direction, design, reels, the website and the shop.','Yasmin approves the content and writes some of the posts.'],
+  approach:['Four logo directions, with the arch and the word sabr chosen as the mark.','A soft palette of cream, butter, terracotta, sage, plum and blush, set in Fraunces, DM Sans and Caveat, with Amiri Quran for the Arabic.','Scenes and reels made with AI image and video tools around one faceless couple, with an English narration voice.','A one-page website: the brand story, the week\'s themes, reels, morning notes, a "pick a feeling, pull a slip" jar, du\'a plaques, the shop, packing and an FAQ.','A shop with the Qur\'an Reminder Jar (Rs 499), a sticker pack of 25 (Rs 200), a tote (Rs 549) and 12 salah tracker cards (Rs 199). The 2027 diary, a 30 nights of tahajjud journal and du\'a plaques are coming soon.','An order form that works out the total and takes the delivery details. Each order is then confirmed on WhatsApp with a payment link.','Packaging, gift wrap and a handwritten note option, plus Instagram stories and highlight covers. The site and shop are built and will open for orders soon.'],
+  decisions:['The spouses reel was first made with cloth and empty rooms, then made again with one faceless couple so it feels more human.','One kitchen scene was drawn again so every face stays hidden.'],
+  gallery:[['loops/ss-rooftop.mp4','Reel: on the rooftop','v','loops/ss-rooftop.jpg'],['loops/ss-rain.mp4','Reel: walking in the rain','v','loops/ss-rain.jpg'],['loops/ss-walk.mp4','Reel: the walk home','v','loops/ss-walk.jpg'],['loops/ss-first-reel-jar.mp4','The first reel: the reminder jar','v','loops/ss-first-reel-jar.jpg'],['img/ss-cover-spouses.jpg','Reel cover: Why does Allah call spouses garments?'],['img/ss-cover-angry.jpg','Reel cover: I\'m not angry!'],['img/ss-cover-circle.jpg','Reel cover: Show me your group chat'],['img/ss-cover-house.jpg','Reel cover: If your deen was a house'],['img/ss-cover-small.jpg','Reel cover: You don\'t need a 5 AM routine'],['img/ss-couple-character-sheet.jpg','The faceless couple, character sheet'],['img/ss-web-hero.jpg','Website: the home page','w'],['img/ss-web-jar.jpg','Website: the Qur\'an Reminder Jar','w'],['img/ss-web-feel.jpg','Website: pick a feeling, pull a slip','w'],['img/ss-web-shop.jpg','Website: the shop','w'],['img/ss-web-duas.jpg','Website: a du\'a for every door','w'],['img/ss-web-m-hero.jpg','Website on a phone: home'],['img/ss-web-m-jar.jpg','Website on a phone: the jar'],['img/ss-web-form.jpg','The order form, confirmed on WhatsApp with a payment link'],['img/ss-story-dua.jpg','Instagram story: your dua is heard'],['img/ss-jar.jpg','The Qur\'an Reminder Jar, Rs 499'],['img/ss-tracker.jpg','Salah tracker cards, Rs 199'],['img/ss-stickers.jpg','Sticker pack of 25, Rs 200'],['img/ss-tote-masjid.jpg','The sabr tote, Rs 549'],['img/ss-unboxing.jpg','Unboxing'],['img/ss-packing.jpg','Packed by hand'],['img/ss-gift-wrap.jpg','Gift wrap with a handwritten note'],['img/ss-shop-family.jpg','The family of products'],['img/ss-diary.jpg','My sabr diary 2027, coming soon'],['img/ss-diary-morning.jpg','The diary, coming soon'],['img/ss-tahajjud.jpg','30 nights of tahajjud journal, coming soon'],['img/ss-dua-plaque.jpg','Du\'a plaque, coming soon']]},
+ {id:'grundfos',be:136272653,agency:'Solvable Creations',org:'Grundfos',title:'Making pump technology easy to read.',
+  desc:'Product and solution posts for engineers, built inside a strict global brand system.',
+  disc:['B2B','Social Media','Product Communication'],year:'2020 – 21',layout:'half',
+  media:{video:'loops/grundfos.mp4',poster:'loops/grundfos.jpg'},
+  context:['Grundfos is a global pump manufacturer. Its posts speak to engineers and facility teams, and they follow a tightly defined global brand.'],
+  role:['Graphic Designer, then Senior Graphic Designer, at Solvable Creations. I worked with the writers on static posts, ads and carousels, and reviewed work from other designers. I was named Employee of the Month in August 2021.'],
+  approach:['Every post leads with one clear benefit, with the technical detail underneath.','A launch series for the IE5 motors.'],
+  decisions:['Respect the brand system first, then find the one thing the engineer actually cares about and make it the headline.'],
+  gallery:[['img/gf-p01.jpg','Grundfos SP submersible pump'],['img/gf-p02.jpg','Monsoon: waterlogging solutions'],['img/gf-p03.jpg','Storm water solutions'],['img/gf-p04.jpg','Pumping station expertise'],['img/gf-p05.jpg','CM Booster pump'],['img/gf-p06.jpg','IE5 motors launch'],['img/grundfos.jpg','Solution post']]},
+ {id:'saint-gobain',be:136272893,agency:'Solvable Creations',org:'Saint-Gobain Vetrotech',title:'Safety glass, explained in one look.',
+  desc:'Social posts for Vetrotech, Saint-Gobain\'s fire-rated and high-security glass brand.',
+  disc:['B2B','Social Media','Product Communication'],year:'2020 – 21',layout:'half',
+  media:{video:'loops/saint-gobain.mp4',poster:'loops/saint-gobain.jpg'},
+  context:['Vetrotech is Saint-Gobain\'s brand for fire-resistant and high-security glass: doors, partitions and full glass-and-frame systems for buildings.'],
+  role:['Senior Graphic Designer at Solvable Creations, one of the 25+ clients I designed for there.'],
+  approach:['One feature per post, with a simple line icon and a two-line headline: high security, fire resistance, complete systems, extended features.','A lifestyle post to show what the glass means for a family: peace of mind at home.'],
+  decisions:['Kept Vetrotech\'s blue, its logo tab and lots of space, so a technical product reads in a second.'],
+  gallery:[['img/sg-p01.jpg','Protection from burglars, peace of mind for you'],['img/sg-p02.jpg','High security: attack, bullet, blast'],['img/sg-p03.jpg','Fire resistant: EI, EW or E'],['img/sg-p04.jpg','System: glass and frame'],['img/sg-p05.jpg','Extended features'],['img/sg-fire.jpg','Fire-rated glass'],['img/sg-kitchen.jpg','Glass in the home']]},
+ {id:'gem-hospital',be:162844527,org:'GEM Hospital',title:'Care, told with warmth.',
+  desc:'Social posts for a multi-speciality hospital in Coimbatore: doctor live sessions, milestones, awards and health days.',
+  disc:['Healthcare','Social Media','Campaigns'],year:'',layout:'half',
+  media:{video:'loops/gem-hospital.mp4',poster:'loops/gem-hospital.jpg'},
+  context:['GEM Hospital is a multi-speciality hospital in Coimbatore, known for gastroenterology, laparoscopic and bariatric surgery.'],
+  approach:['A live-session series with the doctors: one doctor, one question people actually ask, one date and time.','Posts that celebrate the people: rankings, a doctor\'s new role, and the team that kept going through the pandemic.','Health days and community work, like the Care for Life cancer initiative with the Rotary Club.'],
+  decisions:['Hospital green and warm gold, real doctors\' faces and big, calm type, so the posts feel trustworthy, not clinical.'],
+  gallery:[['img/gem-p01.jpg','Ranked No. 1 in Coimbatore'],['img/gem-p06.jpg','Ahead of the curve'],['img/gem-p02.jpg','Care for Life: five cancer survivors treated free'],['img/gem-p03.jpg','Doctor live session'],['img/gem-p04.jpg','A milestone for Dr Praveen Raj'],['img/gem-p05.jpg','OBESICON virtual conference'],['img/gem-p07.jpg','International Women\'s Health Day']]},
+ {id:'netrocon',be:136272783,org:'Netrocon Digital',title:'Hiring posts that make people want to apply.',
+  desc:'Recruitment and lead-generation creatives for a digital marketing agency.',
+  disc:['Social Media','Recruitment','Performance Ads'],year:'',layout:'half',
+  media:{video:'loops/netrocon.mp4',poster:'loops/netrocon.jpg'},
+  context:['Netrocon Digital is a digital marketing agency. Its feed had two jobs: bring in new people for the team, and show prospective clients what the agency does.'],
+  approach:['A hiring series with one post per open role, from graphic designer to Google Ads and SEO, in one dark look with the role as the headline.','Lead-generation ads that sum up a service in one line, like a "digital prescription" for customer acquisition.'],
+  decisions:['Dark grounds, one bright red accent and a single call to action, so every post reads in a second on a phone.'],
+  learned:['Design can be simple and straightforward. With the right elements in the right place, a post does its job.'],
+  gallery:[['img/nc-p01.jpg','Digital mark-getting and targeting'],['img/nc-p02.jpg','We do the homework'],['img/nc-p03.jpg','You give us a target'],['img/nc-p08.jpg','A digital prescription for customer acquisition'],['img/nc-p05.jpg','Carousel: what\'s the reason?'],['img/nc-p06.jpg','We are hiring'],['img/nc-p04.jpg','Hiring: Google Ads'],['img/nc-p07.jpg','Hiring: Facebook Advertising Manager']]},
+ {id:'icat',be:136272681,org:'ICAT Design & Media College',agency:'Netrocon Digital',title:'Selling the dream of ICAT.',
+  desc:'An admissions campaign for a design, media and animation college in Chennai: posters, banners, pamphlets, brochures, animation videos and motion graphics.',
+  disc:['Campaign','Advertising','Motion'],year:'2020',layout:'half',
+  media:{video:'loops/icat.mp4',poster:'loops/icat.jpg'},
+  context:['ICAT is a design, media and animation college in Chennai. The college reached out to us at Netrocon Digital for its admissions season, and it was a fun brief to think about.'],
+  challenge:['Help the college curate its admissions content and get the creatives out to students, across every channel the campaign used.'],
+  role:['Graphic Designer at Netrocon Digital. The college\'s marketing team ran the campaign, and we graphic designers and content writers gave them everything they needed to send out.'],
+  approach:['Posters, banners, pamphlets and brochures for the admissions season.','A post for every course and career, from animation and gaming to photography, fashion and interior design.','Animation videos and motion graphics for the campaign.'],
+  decisions:['It all came together well, and the client was very happy with how admissions went.'],
+  learned:['You have to show the work in a way that brings people inside. It was like selling the dream of ICAT to students. It was fun, and I learned a lot, produced a lot and gave a lot.'],
+  gallery:[['img/icat-p5.jpg','Make a fulfilling career'],['img/icat-p6.jpg','No. 1 animation and gaming college'],['img/icat-p2.jpg','Masters in Animation'],['img/icat-p1.jpg','Become a game designer'],['img/icat-p7.jpg','Get placed'],['img/icat-p4.jpg','Apply now'],['img/icat-p9.jpg','Photography studio'],['img/icat-p8.jpg','Fashion'],['img/icat-p3.jpg','Guest lectures'],['img/icat-1.jpg','Choose Animation, Choose ICAT']]},
+ {id:'idp-welcome',be:170951535,org:'IDP Education',title:'Getting 250+ people to say hello.',
+  desc:'A welcome film for the IDP Digital Campus in Chennai, made for a visit by IDP\'s Board and leadership. Made by one person.',
+  disc:['Film','Photography','Art Direction'],year:'2023',layout:'half',
+  media:{video:'loops/idp-welcome.mp4',poster:'loops/idp-welcome.jpg'},
+  context:['IDP\'s Board and leadership were visiting the Digital Campus. The brief was to create a wow moment as they walked in, on three screens at the entrance.'],
+  role:['Idea, photography, edit and final cut, on my own.'],
+  approach:['I photographed more than 250 people on the team, one by one, each holding a "Welcome to DC" card.','The portraits were cut into one rapid-fire hello, followed by IDP\'s values told by the people who live them.','Mockups of the entrance came first, then the film played on the day.'],
+  decisions:['Faces over logos. A welcome lands harder when it comes from the whole campus. In the words of the Director, IDP Digital Campus: "They could just not believe that it was done by one person."'],
+  gallery:[['img/idp-welcome.jpg','Mockup of the three entrance screens','w'],['img/idpw-3.jpg','The portrait wall'],['img/idpw-4.jpg','The values sequence'],['img/idpw-5.jpg','From mockup to the real entrance'],['loops/idp-welcome-reel.mp4','The film, cut for Instagram','v','loops/idp-welcome-reel.jpg']]},
+ {id:'ielts',be:203653951,org:'IELTS (through IDP Education)',title:'Big news, told in motion.',
+  desc:'A launch reel and YouTube ad for a major IELTS announcement, made with the IELTS team in Australia.',
+  disc:['Motion Graphics','Video','Campaign'],year:'2023 – now',layout:'half',
+  media:{video:'loops/ielts.mp4',poster:'loops/ielts.jpg'},
+  context:['While working with IDP Education, I got the chance to work directly with the IELTS team in Australia. They had a big announcement to make, and they wanted it to land big: a YouTube ad, social media and every other channel.'],
+  challenge:['They needed a catchy reel and promotional video that would carry the announcement on its own, across every platform.'],
+  approach:['I built the whole piece in motion graphics and cut every move to the music, so each shape, word and transition arrives on the beat.','The same edit ran as a YouTube ad and as vertical reels for social.'],
+  decisions:['The team loved it, especially the way the video follows the music.'],
+  learned:['Motion graphics alone, with no photos or footage, can make thumb-stopping content.'],
+  gallery:[['loops/ielts-full.mp4','The IELTS announcement reel','v','loops/ielts-full.jpg']]},
+ {id:'shrus',be:136272971,org:'Shrus Eternity',title:'Letting the sarees do the talking.',
+  desc:'Launch and social posts for a saree store.',
+  disc:['Brand Identity','Social Media','Retail'],year:'',layout:'half',
+  media:{video:'loops/shrus-eternity.mp4',poster:'loops/shrus-eternity.jpg'},
+  context:['Shrus Eternity is a saree store. Its launch and posts needed to feel premium without shouting, so the sarees stay the hero.'],
+  approach:['A warm cream and bronze palette with plenty of space around every saree.','Brand cards and post templates that share one frame and one type style.'],
+  gallery:[['img/shrus.jpg','Brand post'],['img/shrus-open.jpg','Brand post'],['img/shrus-card.jpg','Brand card']]},
+ {id:'idp',be:220508747,org:'IDP Connect UK & Ireland',title:'Making international education easier to navigate.',
+  desc:'Turning complex information into clear, accessible communication for students, universities and international education teams.',
+  disc:['Visual Communication','Marketing Design','Editorial'],year:'2023 – now',layout:'half',
+  media:{video:'loops/wuscas.mp4',poster:'loops/wuscas.jpg'},
+  context:['IDP Connect UK & Ireland runs Whatuni, where students compare and choose UK universities. One of the things I design every year is the brochure for the Whatuni Student Choice Awards (WUSCAs): a black-tie night in London for universities voted best by their own students.'],
+  challenge:['Every table gets a brochure that runs the evening and lists every category, shortlist and sponsor. Guests need to find their award in seconds, and 40 pages still have to read as one piece.'],
+  role:['Marketing and Communication Designer since January 2023, hybrid from Chennai.','For the WUSCAs: brochure design and print production for 2023, 2024 and 2025, and a digital edition for 2026. I also directed the IDP Digital Campus welcome video.'],
+  approach:['A new cover and look each year: a gold-on-black weave in 2023, light rays and a gold hex pattern in 2024, gold rays on navy with event photography in 2025.','Category spreads for all twelve awards: title, explainer, a real student review with stars, the shortlist and the sponsor lock-up.','Welcome letter, running order, menu and sponsor pages, delivered as print-ready files with bleed and crop marks.','For 2026, a long-scroll digital edition for phones, with a contents list that jumps straight to each category.'],
+  decisions:['Every category gets the same beat, so guests find their award quickly. The grid stays put while the cover and colour change each year, which kept new awards, like the 2025 Mental Health and Wellbeing Support category, easy to slot in.'],
+  gallery:[['img/wusca-2025.jpg','WUSCAs 2025 brochure cover'],['img/wusca-2023-spread.jpg','Category spread, 2023','w'],['img/wusca-2024.jpg','WUSCAs 2024 cover'],['img/wusca-2023.jpg','WUSCAs 2023 cover'],['img/wusca-night.jpg','Awards night'],['img/wusca-cat.jpg','Category page'],['img/wusca-2026.jpg','2026 digital edition','w']]},
+ {id:'thin-black-brush',org:'Thin Black Brush',title:'Teaching people how to see.',
+  desc:'Helping aspiring designers explore observation, creative thinking and communication through practical activities and conversations.',
+  disc:['Design Education','Mentoring','Communication'],year:'2023 – now',layout:'half',
+  media:{img:'img/teach-3.jpg',alt:'Reno with his class on the last day, everyone smiling'},
+  context:['Helping aspiring designers explore observation, creative thinking and communication through practical activities and conversations.'],
+  role:['Design Tutor since March 2023.'],
+  gallery:[['img/teach-1.jpg','A session on balance in design'],['img/teach-2.jpg','Walking through a layout, live'],['img/teach-4.jpg','Heads down, building',''],['img/teach-3.jpg','The last day: a thank-you collage from the class','w'],['img/reno-teaching.jpg','Beside a board of student illustrations']]}
+];
+const XP=[
+ ['IDP Connect UK & Ireland','Marketing & Communication Designer','2023 – now','Remote, for the UK & Ireland marketing team. Case studies, presentations, brochures and campaigns for IELTS, Whatuni, Hotcourses Abroad and the Whatuni Student Choice Awards. Directed the IDP Digital Campus welcome video.'],
+ ['Thin Black Brush','Design Tutor','2023 – now','Teaching design and communication to students preparing for IIT design entrance exams, through hands-on activities.'],
+ ['I-PAC','Senior Graphic Designer, then Fellow','2022 – 25','Campaign communication design, with a later stint as a freelance Graphic Design Specialist and a fellowship.'],
+ ['Sun News (through TING)','Lead Graphic Designer','2021 – 22','On-site in the Sun News newsroom: explainers, live-result templates, data cards, thumbnails and animated content.'],
+ ['Notion Press','Cover Designer','2021','Book covers, August to September 2021.'],
+ ['Solvable Creations','Graphic Designer, then Senior Graphic Designer','2019 – 21','More than 25 clients, including Saint-Gobain, Grundfos and PMI. Employee of the Month, August 2021.'],
+ ['Film Companion','Graphic Design Intern','2020 – 21','Key art and social templates for FC Gold reviews and the Hotlist.'],
+ ['NalandaWay Foundation','Graphic Designer','2021','January to April 2021.']
+];
+const EDU=[['Education',[['MA, Social Entrepreneurship','Madras School of Social Work, 2025'],['B.Com, Corporate Secretaryship','Mar Gregorios College, 2016 – 19']]],
+ ['Recognition',[['Outstanding Mentor, 2024 – 25','Foundation for Excellence × IDP'],['Employee of the Month','Solvable Creations, August 2021']]],
+ ['Certifications',[['Figma Essential Training','LinkedIn Learning, 2025'],['Accelerating Your Career with Personal Branding','LinkedIn Learning, 2025'],['Goal Setting: Objectives and Key Results (OKRs)','LinkedIn Learning, 2024'],['Learning Canva','LinkedIn Learning, 2023'],['Project Management Foundation','Project Management Institute, 2022'],['Digital Marketing','Loyola Institute of Business Administration (LIBA), 2021']]],
+ ['Volunteering & community',[['Student Mentor','Foundation for Excellence, 2023 – now'],['Volunteer Teacher','Teach For India, 2023 – 24'],['Photography Class Volunteer','Chennai Photo Biennale'],['Operations Crew','TEDxNapier Bridge Countdown, 2025'],['Student Coordinator','Unpacking Sustainability, MSSW × Fairtrade NAPP, 2025'],['Delegate','Global Future Forum, Malaysia, 2025']]]];
+/* Kind words: [quote, name, role as LinkedIn shows it]. Empty = section hidden. */
+const KIND=[
+ ["Reno has been an integral part of the design team at Netrocon Digital. He has worked with the team to give deliverables on time and meet deadlines. He is always willing to offer assistance and has a great rapport with the entire team.","Sanchi Tibrewala","Digital Project Manager. Managed Reno at Netrocon Digital"],
+ ["Reno K has been an exceptional mentor for me throughout the 2024-25 FFE mentorship program. His friendly and approachable demeanor created a comfortable environment where I felt at ease discussing anything. ... Reno's mentorship has made a significant positive impact on my experience.","Sindhuja S","Mentee, Foundation for Excellence mentorship programme"],
+ ["His dedication and talent in academics have truly set him apart. ... he has shown great potential in leadership and collaboration as a Secretary in his department associations and was always eager to contribute positively to group projects and college initiatives.","Ann Hepzibah Niraja.S","Educational Leader and Student Mentor. Reno's mentor at Mar Gregorios College"]
+];
+const NOW=[['Exploring','AI as a creative collaborator.'],['Thinking about','How to make information feel less overwhelming.'],['Learning','How to ask better questions.'],['Enjoying','The space between design and storytelling.'],['Based in','India.']];
+const FUN=[
+ {t:'Travel',d:'Places that changed how I see things.',p:['img/off/tr-03.jpg','img/off/tr-10.jpg','img/off/tr-11.jpg']},
+ {t:'Food',d:'Banana leaves, street stalls and a lot of filter coffee.',p:['img/off/fd-04.jpg','img/off/food-01.jpg','img/off/fd-01.jpg','img/off/food-04.jpg','img/off/fd-02.jpg','img/off/food-10.jpg','img/off/fd-06.jpg','img/off/food-02.jpg','img/off/fd-07.jpg','img/off/food-03.jpg','img/off/fd-03.jpg','img/off/food-08.jpg','img/off/fd-09.jpg','img/off/food-05.jpg','img/off/fd-05.jpg','img/off/food-12.jpg','img/off/fd-08.jpg','img/off/fd-10.jpg','img/off/food-11.jpg']},
+ {t:'Classroom',d:'Where I learn the most, usually from the students.',p:['img/off/teach-05.jpg','img/off/teach-02.jpg','img/off/teach-04.jpg','img/off/teach-06.jpg','img/off/teach-03.jpg']},
+ {t:'Stages',d:'Crew tees, backstage and the lights coming on.',p:['img/off/tedx-06.jpg','img/off/tedx-07.jpg','img/off/tedx-08.jpg']},
+ {t:'Nature',d:'Flowers on the way and skies worth stopping for.',p:['img/off/nt-03.jpg','img/off/nature-07.jpg','img/off/nature-01.jpg','img/off/nt-02.jpg','img/off/nt-04.jpg','img/off/nt-05.jpg','img/off/nature-09.jpg','img/off/nt-07.jpg','img/off/nt-08.jpg','img/off/nt-09.jpg','img/off/nature-06.jpg','img/off/nt-11.jpg','img/off/nt-12.jpg']},
+ {t:'Pets',d:'The friends who never ask for revisions.',p:['img/off/pets-01.jpg','img/off/pt-03.jpg','img/off/pets-03.jpg','img/off/pt-02.jpg','img/off/pets-04.jpg','img/off/pets-06.jpg','img/off/pt-07.jpg','img/off/pets-08.jpg','img/off/pt-08.jpg','img/off/pets-05.jpg','img/off/pt-10.jpg','img/off/pets-07.jpg','img/off/pt-09.jpg','img/off/pets-10.jpg','img/off/pt-04.jpg','img/off/pt-12.jpg']}
+];
+
+const ICO={LinkedIn:'M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z',Behance:'M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm13.635-5.967a2.13 2.13 0 0 0-1.654-.619 2.336 2.336 0 0 0-1.163.259 2.474 2.474 0 0 0-.738.62 2.359 2.359 0 0 0-.396.792c-.074.239-.12.485-.137.734h4.769a3.239 3.239 0 0 0-.679-1.785l-.002-.001Zm-13.813-.648a2.254 2.254 0 0 0 1.423-.433c.399-.355.607-.88.56-1.413a1.916 1.916 0 0 0-.178-.891 1.298 1.298 0 0 0-.495-.533 1.851 1.851 0 0 0-.711-.274 3.966 3.966 0 0 0-.835-.073H3.241v3.631h3.293v-.014ZM21.62 5.122h-5.976v1.527h5.976V5.122Z',Instagram:'M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077',Upwork:'M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z'};
+const CONTACT={email:'knowingreno@gmail.com',links:[['LinkedIn','https://www.linkedin.com/in/hustlereno/'],['Behance','https://www.behance.net/renorj'],['Instagram','https://www.instagram.com/hustlereno/'],['Upwork','https://www.upwork.com/freelancers/~015cb8733eaa23d8a8'],['Portfolio PDF','pdf/Reno-K_Portfolio-2026.pdf']]};
+
+/* ===================== rendering ===================== */
+const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const PH={
+ ting:()=>{const t=['06:00','07:30','09:00','11:15','13:00','16:45','19:30','21:00'],r=t.map(x=>`<span>${x} UPDATE</span>`).join('');return `<div class="ph ph-ting"><span class="mono">TING · Newsroom design</span><div><div class="big">The news<br>doesn't wait.</div><div class="rule"></div><div style="overflow:hidden"><div class="tick">${r+r}</div></div></div></div>`;}
+};
+function mediaHTML(p,hero){const m=p.media;let h;
+ if(m.video)h=`<video muted loop playsinline preload="none" poster="${m.poster}" data-src="${m.video}" aria-label="${esc(p.org)} work, short loop"></video>`;
+ else if(m.img)h=`<img src="${m.img}" alt="${esc(m.alt||p.org)}" loading="lazy">`;
+ else h=PH[m.ph]()+`<span class="tag">Preview material · real work coming soon</span>`;
+ return h;}
+function renderGrid(){$('#grid').innerHTML=PROJECTS.map(p=>`<a class="card ${p.layout==='full'?'full':''} rv" href="#${p.id}" data-id="${p.id}"><div class="media">${mediaHTML(p)}</div><div class="ci"><h3>${esc(p.title)}</h3><span class="arw" aria-hidden="true">↗</span><p>${esc(p.desc)}</p><span class="mono">${esc(p.org)} · ${p.disc.map(esc).join(', ')}${p.year?' · '+esc(p.year):''}</span></div></a>`).join('');}
+function renderXP(){$$('[data-xp]').forEach(ul=>{ul.innerHTML=XP.map(([o,r,y,d],i)=>`<li><button aria-expanded="false"><span class="org">${esc(o)}</span><span class="role">${esc(r)}</span><span class="yr mono">${esc(y)}</span><span class="pm" aria-hidden="true">+</span></button><div class="dt"><div><p>${esc(d)}</p></div></div></li>`).join('');
+ $$('button',ul).forEach(b=>b.onclick=()=>{const li=b.parentNode,o=li.classList.toggle('op');b.setAttribute('aria-expanded',o);});});
+ $$('[data-kind]').forEach(d=>{if(!KIND.length){d.hidden=true;return}d.innerHTML=`<p class="mono">Kind words</p><h2>Kind words from people I have worked and learned with.</h2><div class="kw">${KIND.map(([q,n,r])=>`<figure><i class="kq" aria-hidden="true">“</i><blockquote>${esc(q)}</blockquote><figcaption><span class="av" aria-hidden="true">${n.split(/\s+/).slice(0,2).map(w=>w[0]).join('')}</span><span><b>${esc(n)}</b><span>${esc(r)}</span></span></figcaption></figure>`).join('')}</div><a class="tl" href="https://www.linkedin.com/in/hustlereno/details/recommendations/" target="_blank" rel="noopener">Read them on LinkedIn <span class="arw">↗</span></a>`});
+ $$('[data-edu]').forEach(d=>d.innerHTML=EDU.map(([h,rows])=>`<div><h3>${h}</h3>${rows.map(([a,b])=>`<p>${esc(a)}<br><span>${esc(b)}</span></p>`).join('')}</div>`).join(''));
+ $$('[data-now]').forEach(d=>d.innerHTML=NOW.map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join(''));
+ $$('[data-contact]').forEach(d=>{const svg=(n)=>ICO[n]?`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICO[n]}"/></svg>`:n=='Portfolio PDF'?`<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>`:`<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 2.5h8.5L19 7v14.5H6z"/><path d="M14.5 2.5V7H19M9 12h7M9 15.5h7M9 19h4"/></svg>`;
+ const links=[...CONTACT.links,['Résumé','Reno_K_Resume.pdf']];
+ d.innerHTML=`<div class="wrap ct rv"><h2>Have something <span class="it">interesting</span> in mind?</h2><p>A project, a collaboration, a design question or just a good conversation. I'd love to hear from you.</p><a class="btn" href="#wall">Say hello <span class="arw">↗</span></a>
+ <div class="lk"><p class="mono">Write to me</p><div class="lk-mail"><a href="mailto:${CONTACT.email}">${CONTACT.email}</a><button class="tb" data-copy="${CONTACT.email}">Copy</button></div>
+ <p class="mono">Find me here</p><div class="ico">${links.map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="${n}" data-t="${n}">${svg(n)}</a>`).join('')}</div></div></div>`;
+ $$('[data-copy]',d).forEach(b=>b.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1600)});});}
+function renderFun(){const cls=(n,k)=>{const w=new Set([...Array(n).keys()].filter(i=>i&&i%7==4));let c=n+3+w.size;for(let i=n-1;c%4&&i>0;i--)if(!w.has(i)){w.add(i);c++}const ph=(n+3)%2&&k==n-1;return (k==0?' f1':w.has(k)?' f2':'')+(ph?' f3':'')};const tabs=$('#tabs'),ph=$('#ph'),tt=$('#tabtxt');if(tt)tt.remove();
+ tabs.innerHTML=FUN.map((f,i)=>`<a href="#fun" data-ch="${i}">${f.t} <sup>${f.p.length}</sup></a>`).join('');
+ ph.innerHTML=FUN.map((f,i)=>`<section class="ch" id="ch-${i}"><header><p class="mono">${String(i+1).padStart(2,'0')} · ${f.t}</p><h2>${esc(f.d)}</h2></header><div class="mas">${f.p.map((s,k)=>`<figure class="bw${cls(f.p.length,k)}"><img src="${s}" alt="${f.t} photo ${k+1}" loading="lazy" data-cap=""></figure>`).join('')}</div></section>`).join('');
+ $$('a',tabs).forEach(a=>a.onclick=e=>{e.preventDefault();$('#ch-'+a.dataset.ch).scrollIntoView({behavior:'smooth',block:'start'})});
+ if('IntersectionObserver' in window){if(matchMedia('(hover:none)').matches){const io=new IntersectionObserver(es=>es.forEach(x=>x.target.classList.toggle('c',x.isIntersecting)),{rootMargin:'-35% 0px -35% 0px'});$$('.bw',ph).forEach(f=>io.observe(f));}
+ const sp=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){const i=x.target.id.slice(3);$$('a',tabs).forEach(a=>a.classList.toggle('on',a.dataset.ch==i))}}),{rootMargin:'-40% 0px -55% 0px'});$$('.ch',ph).forEach(c=>sp.observe(c));}}
+const SEC=[['context','Context'],['challenge','Challenge'],['role','Role and collaborators'],['approach','Approach'],['decisions','Design decisions'],['learned','What I learned'],['exploration','Exploration']];
+function renderCase(p){const i=PROJECTS.indexOf(p),nx=PROJECTS[(i+1)%PROJECTS.length];
+ const missing=p.learned?[]:['learned'];
+ const body=SEC.filter(([k])=>p[k]).map(([k,h])=>`<h2>${h}</h2><div class="tx">${k==='approach'?`<ul>${p[k].map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:p[k].map(x=>`<p>${esc(x)}</p>`).join('')}</div>`).join('');
+ const fl=p.media.video?`<video muted loop playsinline autoplay preload="auto" poster="${p.media.poster}" src="${p.media.video}"></video>`:mediaHTML(p);
+ $('#cs').innerHTML=`<div class="cs-top"><a class="back" href="#work">← All work</a><p class="mono" style="margin-top:28px">${esc(p.org)}</p><div class="cs-hd"><h1 style="margin-top:12px">${esc(p.title)}</h1><a class="btn be-btn" href="${p.be?'https://www.behance.net/gallery/'+p.be+'/'+p.id:'https://www.behance.net/renorj'}" target="_blank" rel="noopener">${p.be?'View on Behance':'More on Behance'} <span class="arw">↗</span></a></div><p class="lead">${esc(p.desc)}</p>
+ <div class="meta"><div><b>Organisation</b>${esc(p.org)}</div>${p.agency?`<div><b>Agency</b>${esc(p.agency)}</div>`:''}<div><b>Discipline</b>${p.disc.map(esc).join(', ')}</div>${p.year?`<div><b>Year</b>${esc(p.year)}</div>`:''}${(XP.find(x=>x[0].startsWith(p.org.split(' ')[0]))||['',''])[1]?`<div><b>My role</b>${esc((XP.find(x=>x[0].startsWith(p.org.split(' ')[0]))||['',''])[1])}</div>`:''}</div></div>
+ </div>
+ <div class="flag" style="view-transition-name:hero">${fl}</div>
+ <div class="cs-b">${body}
+ ${p.gallery?'':`<h2>Final applications</h2><div class="tx"><p class="todo">The artwork for this project is on its way. Until then, the preview above is placeholder material.</p></div>`}
+ ${missing.length?`<h2>What I learned</h2><div class="tx"><p class="todo">I'm still writing up ${missing.filter(k=>k!=='learned').map(k=>({challenge:'the challenge',approach:'the approach',decisions:'the design decisions',exploration:'the explorations'}[k])).concat(p.learned?[]:['what I learned']).join(', ').replace(/, ([^,]*)$/,' and $1')} for this one, in my own words.</p></div>`:''}
+ </div>
+ ${p.gallery?`<div class="gal">${p.gallery.map(([s,c,w,po])=>w==='v'?`<figure class="vid"><video controls playsinline preload="none" poster="${po||''}" src="${s}"></video><figcaption>${esc(c)}</figcaption></figure>`:`<figure class="${w?'w':''}"><img src="${s}" alt="${esc(c)}" loading="lazy" data-cap="${esc(c)}"><figcaption>${esc(c)}</figcaption></figure>`).join('')}</div>`:''}
+ <a class="nx" href="#${nx.id}"><span class="mono">Next project · ${esc(nx.org)}</span><h3>${esc(nx.title)} <span class="arw">↗</span></h3></a>`;
+ document.title=`${p.org} — Reno K`;}
+
+/* ===================== let's talk ===================== */
+const TOPICS=[
+ {k:'project',e:'✏️',t:'A project',s:'Brand, campaign, print or social work.',extra:[['What do you need?',['Brand identity','Campaign','Social media','Editorial or print','Motion','Not sure yet'],1],['When?',['This month','In 1 to 3 months','Just exploring'],0]]},
+ {k:'collab',e:'🤝',t:'A collaboration',s:'Something we could make together.',extra:[['What kind?',['A side project','A workshop or talk','Content together','Something else'],0]]},
+ {k:'role',e:'💼',t:'A role',s:'Full-time, contract or remote.',extra:[['What type?',['Full-time','Contract','Freelance'],1],['Where?',['India','UK','Malaysia','Singapore','Remote'],1]]},
+ {k:'question',e:'💡',t:'A design question',s:'Ask me anything about design.',extra:[]},
+ {k:'hi',e:'👋',t:'Just saying hi',s:'Always welcome.',extra:[]}
+];
+function renderTalk(){const tp=$('#topics'),ex=$('#tkextra'),nm=$('#tkname'),em=$('#tkemail'),ms=$('#tkmsg'),ln=$('#tklink'),out=$('#tkout');
+ let cur=null,picks={};
+ const save=()=>{try{localStorage.setItem('renoTalk',JSON.stringify({cur,picks,n:nm.value,e:em.value,m:ms.value,l:ln.value}))}catch(e){}};
+ tp.innerHTML=TOPICS.map(t=>`<button role="radio" aria-checked="false" data-k="${t.k}"><i aria-hidden="true">${t.e}</i><b>${t.t}</b><span>${t.s}</span></button>`).join('');
+ const pick=k=>{cur=k;const t=TOPICS.find(x=>x.k===k);$$('button',tp).forEach(b=>b.setAttribute('aria-checked',b.dataset.k===k));
+  ex.innerHTML=t.extra.map(([q,opts,multi],gi)=>`<div class="grp"><p>${q}${multi?' (pick any)':''}</p><div class="chipset" data-g="${gi}" data-m="${multi}">${opts.map(o=>`<button aria-pressed="${(picks[q]||[]).includes(o)}">${o}</button>`).join('')}</div></div>`).join('');
+  $$('.chipset',ex).forEach(cs=>{const q=t.extra[+cs.dataset.g][0],multi=cs.dataset.m==='1';$$('button',cs).forEach(b=>b.onclick=()=>{let a=picks[q]||[];const o=b.textContent;
+   if(multi)a=a.includes(o)?a.filter(x=>x!==o):[...a,o];else a=a.includes(o)?[]:[o];picks[q]=a;$$('button',cs).forEach(x=>x.setAttribute('aria-pressed',a.includes(x.textContent)));save();});});
+  if(!ms.value.trim()||ms.value.trim()==='Hi Reno,')ms.placeholder={project:'Hi Reno, here is what we are working on…',collab:'Hi Reno, I had an idea…',role:'Hi Reno, we are hiring for…',question:'Hi Reno, quick question…',hi:'Hi Reno!'}[k];save();};
+ $$('button',tp).forEach(b=>b.onclick=()=>pick(b.dataset.k));
+ const cnt=()=>$('#tkcnt').textContent=ms.value.length+' / 1500';
+ [nm,em,ms,ln].forEach(f=>f.addEventListener('input',()=>{save();cnt();}));
+ try{const d=JSON.parse(localStorage.getItem('renoTalk')||'null');if(d){picks=d.picks||{};nm.value=d.n||'';em.value=d.e||'';ms.value=d.m||'';ln.value=d.l||'';if(d.cur)pick(d.cur);cnt();}}catch(e){}
+ const compose=()=>{const t=TOPICS.find(x=>x.k===cur);const lines=[ms.value.trim(),''];
+  if(t)Object.entries(picks).forEach(([q,a])=>{if(a.length&&t.extra.some(x=>x[0]===q))lines.push(q+' '+a.join(', '));});
+  if(ln.value.trim())lines.push('Link: '+ln.value.trim());lines.push('','From: '+(nm.value.trim()||'(no name)')+(em.value.trim()?' <'+em.value.trim()+'>':''),'Sent from the Let\'s talk page on Reno K\'s site');
+  return {subj:(t?t.t:'Hello')+(nm.value.trim()?' from '+nm.value.trim():''),body:lines.join('\n')};};
+ const check=()=>{if(!cur){out.textContent='Pick what it\'s about first.';tp.scrollIntoView({behavior:still?'auto':'smooth',block:'center'});return false;}
+  if(!ms.value.trim()){out.textContent='Write a line or two first. Even "hi" counts.';ms.focus();return false;}
+  if(em.value.trim()&&!em.checkValidity()){out.textContent='That email doesn\'t look quite right.';em.focus();return false;}return true;};
+ $('#tksend').onclick=()=>{if(!check())return;const c=compose();const a=document.createElement('a');a.href='mailto:'+CONTACT.email+'?subject='+encodeURIComponent(c.subj)+'&body='+encodeURIComponent(c.body);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+  out.textContent='Your email app should open now. If it didn\'t, tap "Copy my message" and paste it into an email to '+CONTACT.email+'.';};
+ $('#tkcopy').onclick=async()=>{if(!check())return;const c=compose();try{await navigator.clipboard.writeText('To: '+CONTACT.email+'\nSubject: '+c.subj+'\n\n'+c.body);out.textContent='Copied. Paste it into an email to '+CONTACT.email+'.';}catch(e){out.textContent='Your browser would not copy. Email '+CONTACT.email+' directly.';}};
+
+ $('#cpmail').onclick=async e=>{try{await navigator.clipboard.writeText(CONTACT.email);e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy',1600);}catch(x){e.target.textContent='Select it above';}};
+ const tick=()=>{const now=new Date(),t=now.toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit',hour12:true}),hr=+now.toLocaleString('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',hour12:false});
+  $('#tktime').textContent=`It's ${t} in India`;const late=hr>=23||hr<7;$('#tkdot').classList.toggle('off',late);
+  $('#tkmood').textContent=late?'Probably asleep. Your note will be waiting for me.':hr<12?'Morning here.':hr<18?'Afternoon here.':'Evening here.';};
+ tick();setInterval(tick,30000);}
+
+/* ===================== video: play only in view ===================== */
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src&&v.dataset.src)v.src=v.dataset.src;if(!still)v.play().catch(()=>{});}else v.pause();}),{rootMargin:'120px'});
+const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
+const watch=()=>{$$('video[data-src]').forEach(v=>vio.observe(v));$$('.rv:not(.in)').forEach(el=>rio.observe(el));};
+
+/* ===================== router ===================== */
+const PAGES={'':'home',work:'home',about:'about',fun:'fun',playground:'home',resume:'resume',wall:'wall',talk:'wall'};
+const BASE=document.title;
+function route(){const h=decodeURIComponent(location.hash.slice(1));const proj=PROJECTS.find(p=>p.id===h);
+ const pg=proj?'case':(PAGES[h]!==undefined?PAGES[h]:'404');
+ $$('main>section').forEach(s=>s.classList.toggle('on',s.id==='p-'+pg));
+ $$('.nav ul a').forEach(a=>a.classList.toggle('on',a.dataset.p===pg||(pg==='case'&&a.dataset.p==='home')));
+ if(proj)renderCase(proj);else document.title=BASE;
+ if(pg==='wall'&&window.fitWall)setTimeout(fitWall,30);
+ if(pg==='404')drawNF();
+ if(pg==='home'&&booted)$('#hero').classList.add('in');
+ window.scrollTo(0,0);watch();}
+let lastCard=null;
+addEventListener('click',e=>{const c=e.target.closest('a.card');if(c){lastCard=$('.media',c);}});
+addEventListener('hashchange',()=>{if(document.startViewTransition&&!still){if(lastCard)lastCard.style.viewTransitionName='hero';const t=document.startViewTransition(()=>{if(lastCard)lastCard.style.viewTransitionName='';route();});t.finished.finally(()=>{lastCard=null;});}else route();});
+$$('[data-scroll]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.scroll).scrollIntoView({behavior:still?'auto':'smooth'});}));
+$('#top').onclick=()=>scrollTo({top:0,behavior:still?'auto':'smooth'});
+$('#yr').textContent=new Date().getFullYear();
+addEventListener('scroll',()=>$('#nav').classList.toggle('sc',scrollY>8),{passive:true});
+/* touch: tap a hover-word to show its picture */
+$$('.hw').forEach(w=>w.addEventListener('click',()=>{const on=w.classList.toggle('show');if(on)setTimeout(()=>w.classList.remove('show'),2200);}));
+
+/* ===================== lightbox ===================== */
+const lb=$('#lb'),lbf=$('#lbf');let set=[],at=0,opener=null;
+function lbShow(){const el=set[at],cap=el.dataset.cap||el.alt||'';lbf.innerHTML=(el.dataset.lb?`<video src="${el.dataset.lb}" autoplay loop muted playsinline controls></video>`:`<img src="${el.currentSrc||el.src}" alt="${esc(cap)}">`)+`<figcaption>${esc(cap)}${set.length>1?` <span class="mono">· ${at+1} / ${set.length}</span>`:''}</figcaption>`;
+ $('.pv',lb).style.display=$('.nxb',lb).style.display=set.length>1?'':'none';}
+function lbOpen(el){const box=el.closest('.gal,.pl,.ph-grid,.amq');set=$$('img[data-cap],video[data-lb]',box);at=set.indexOf(el);if(box.classList.contains('amq')){const n=set.length/2;at%=n;set=set.slice(0,n);}opener=el;lb.classList.add('on');lbShow();$('.x',lb).focus();document.body.style.overflow='hidden';}
+function lbClose(){lb.classList.remove('on');lbf.innerHTML='';document.body.style.overflow='';opener&&opener.focus&&opener.focus();}
+addEventListener('click',e=>{const el=e.target.closest('.gal img,.pl img,.pl video,.ph-grid img,.amq img');if(el){lbOpen(el);}});
+$('.x',lb).onclick=lbClose;$('.pv',lb).onclick=()=>{at=(at+set.length-1)%set.length;lbShow();};$('.nxb',lb).onclick=()=>{at=(at+1)%set.length;lbShow();};
+lb.addEventListener('click',e=>{if(e.target===lb)lbClose();});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lbClose();if(e.key==='ArrowLeft')$('.pv',lb).click();if(e.key==='ArrowRight')$('.nxb',lb).click();});
+$$('.gal img,.pl img,.ph-grid img').forEach(i=>i.tabIndex=0);
+addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.gal img,.pl img,.pl video,.ph-grid img'))lbOpen(e.target);});
+
+/* ===================== easter egg: O confetti ===================== */
+/* Triple-click the RENO wordmark, or type "reno" anywhere. */
+const egg=$('#egg');let clicks=[],typed='';
+function confetti(){if(!window.RENO||still)return;const d=devicePixelRatio||1,W=egg.width=innerWidth*d,H=egg.height=innerHeight*d,x=egg.getContext('2d');
+ const SH=['Star','Heart','Smile','Bulb','Pencil','Pen nib','Dot'],P=Array.from({length:26},(_,i)=>({s:SH[i%SH.length],x:W*(.1+Math.random()*.8),y:-60*d-Math.random()*H*.5,v:(2+Math.random()*3)*d,r:Math.random()*60-30,vr:Math.random()*4-2,z:(34+Math.random()*30)*d}));
+ const t0=performance.now();(function f(now){x.clearRect(0,0,W,H);const t=(now-t0)/1000;P.forEach(p=>{p.y+=p.v;p.v+=.12*d;p.r+=p.vr;RENO.sticker(x,p.s,p.x,p.y,p.z,p.r);});if(t<3.2)requestAnimationFrame(f);else x.clearRect(0,0,W,H);})(t0);}
+$('#wm').addEventListener('click',()=>{const n=performance.now();clicks=clicks.filter(t=>n-t<900);clicks.push(n);if(clicks.length>=3){clicks=[];confetti();}});
+addEventListener('keydown',e=>{if(e.target.matches('input,textarea'))return;typed=(typed+e.key.toLowerCase()).slice(-4);if(typed==='reno')confetti();});
+function drawNF(){const c=$('#nfo');if(!window.RENO||!c)return;const d=devicePixelRatio||1;c.width=c.clientWidth*d;c.height=c.clientHeight*d;const x=c.getContext('2d');x.clearRect(0,0,c.width,c.height);RENO.sticker(x,'Smile',c.width/2,c.height/2,c.width*.78,-8);}
+window.drawStk=()=>{if($('#p-404').classList.contains('on'))drawNF();};
+console.log('%cHello, curious one. Try typing "reno".','font:500 14px Geist,sans-serif;color:#4C7CF0');
+
+/* hero lines rise once the RENO opener has finished */
+let booted=false;const boot=()=>{if(booted)return;booted=true;$('#hero').classList.add('in');};
+const OPENER_OFF=true;if(still||OPENER_OFF)boot();else{new MutationObserver(ms=>ms.forEach(m=>m.removedNodes.forEach(n=>{if(n.style&&n.style.zIndex==='9999')boot();}))).observe(document.body,{childList:true});setTimeout(boot,8000);}
+renderGrid();renderXP();renderFun();renderTalk();route();
+
+/* wrap photos so they get film grain */
+(function(){const S='.gal img,.ph-grid img,.ab figure:not(.blob) img,.pl img,.amq img';
+function wrap(){document.querySelectorAll(S).forEach(i=>{if(i.parentElement.classList.contains('gr'))return;const s=document.createElement('span');s.className='gr';i.parentNode.insertBefore(s,i);s.appendChild(i)})}
+wrap();new MutationObserver(wrap).observe(document.body,{childList:true,subtree:true})})();
+/* hero circle: cycle photos */
+(function(){const im=document.querySelectorAll('.av img');if(im.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches)return;let k=0;setInterval(()=>{im[k].classList.remove('on');k=(k+1)%im.length;im[k].classList.add('on')},2600)})();
+</script><script>
+{
+const ink=document.getElementById('ink'),board=document.getElementById('board'),ctx=ink.getContext('2d');
+const PENS=['#202124','#4C7CF0','#22A889','#F2A93B','#E5537A'];let pen=PENS[0],mode='draw',drawing=false,last=null,dirty=false;
+const pens=document.getElementById('pens');pens.innerHTML=PENS.map((c,i)=>`<button style="background:${c}" aria-label="Pen ${i+1}"${i?'':' class="on"'}></button>`).join('');
+[...pens.children].forEach((b,i)=>b.onclick=()=>{pen=PENS[i];mode='draw';[...pens.children].forEach(x=>x.classList.toggle('on',x===b));er.classList.remove('on');});
+const er=document.querySelector('[data-t=erase]');er.onclick=()=>{mode='erase';er.classList.add('on');[...pens.children].forEach(x=>x.classList.remove('on'));};
+document.querySelector('[data-t=clear]').onclick=()=>{ctx.clearRect(0,0,ink.width,ink.height);board.querySelectorAll('.placed').forEach(p=>p.remove());dirty=false;};
+const fit=()=>{const r=ink.getBoundingClientRect(),d=devicePixelRatio||1;if(!r.width)return;const tmp=document.createElement('canvas');tmp.width=ink.width;tmp.height=ink.height;tmp.getContext('2d').drawImage(ink,0,0);ink.width=r.width*d;ink.height=r.height*d;ctx.drawImage(tmp,0,0);};
+window.fitWall=fit;new ResizeObserver(fit).observe(board);
+const pt=e=>{const r=ink.getBoundingClientRect(),d=devicePixelRatio||1;return[(e.clientX-r.left)*d,(e.clientY-r.top)*d];};
+ink.addEventListener('pointerdown',e=>{if(stamp){placeStamp(e);return;}drawing=true;last=pt(e);ink.setPointerCapture(e.pointerId);});
+ink.addEventListener('pointermove',e=>{if(!drawing)return;const p=pt(e),d=devicePixelRatio||1;ctx.globalCompositeOperation=mode==='erase'?'destination-out':'source-over';ctx.strokeStyle=pen;ctx.lineWidth=(mode==='erase'?26:4.5)*d;ctx.lineCap=ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(...last);ctx.lineTo(...p);ctx.stroke();last=p;dirty=true;});
+addEventListener('pointerup',()=>drawing=false);
+/* stamps: the O shapes */
+let stamp=null;const SH=['Star','Heart','Smile','Bulb','Pencil','Pen nib'];const st=document.getElementById('stamps');
+st.innerHTML=SH.map(s=>`<canvas data-s="${s}" title="Stamp a ${s.toLowerCase()}" role="button" tabindex="0"></canvas>`).join('');
+const drawStamps=()=>{if(!window.RENO)return setTimeout(drawStamps,300);[...st.children].forEach(c=>{const d=devicePixelRatio||1;c.width=40*d;c.height=40*d;RENO.sticker(c.getContext('2d'),c.dataset.s,20*d,20*d,26*d,0);c.onclick=()=>{stamp=c.dataset.s;[...st.children].forEach(x=>x.style.outline=x===c?'2px solid #202124':'');msg.textContent='Tap the board to stamp it.';};});};drawStamps();
+const placeStamp=e=>{const p=pt(e),d=devicePixelRatio||1,z=64*d,r=(Math.random()*24-12);RENO.sticker(ctx,stamp,p[0],p[1],z*.75,r);dirty=true;stamp=null;[...st.children].forEach(x=>x.style.outline='');msg.textContent='';};
+/* note colour + prompts */
+const compose=document.getElementById('compose'),wish=document.getElementById('wish'),from=document.getElementById('from'),msg=document.getElementById('msg');
+const SW=['#FFE6A8','#D9E5FF','#CFF0E4','#FFD9E2'];const sw=document.getElementById('sw');sw.innerHTML=SW.map(c=>`<button style="background:${c}" aria-label="Note colour"></button>`).join('');[...sw.children].forEach((b,i)=>b.onclick=()=>compose.style.background=SW[i]);
+const P=['Wish me luck','Tell me a bad pun','Pitch me a project','Review my site, honestly','Say vanakkam','Recommend a biryani spot'];
+const PS={'Wish me luck':'Dear Reno, I wish you ','Tell me a bad pun':'Here is a pun so bad you will groan: ','Pitch me a project':'Hi Reno, I have a project idea: ','Review my site, honestly':'Honest review of your site: ','Say vanakkam':'Vanakkam Reno! ','Recommend a biryani spot':'You have to try the biryani at '};
+const pr=document.getElementById('prompts');pr.innerHTML=P.map(p=>`<button>${p}</button>`).join('');[...pr.children].forEach(b=>b.onclick=()=>{wish.value=PS[b.textContent];wish.focus();wish.setSelectionRange(wish.value.length,wish.value.length);});
+try{wish.value=localStorage.getItem('renoWish')||'';from.value=localStorage.getItem('renoFrom')||'';}catch(e){}
+wish.oninput=()=>{try{localStorage.setItem('renoWish',wish.value)}catch(e){}};from.oninput=()=>{try{localStorage.setItem('renoFrom',from.value)}catch(e){}};
+document.getElementById('send').onclick=()=>{const t=wish.value.trim();if(!t){msg.textContent='Write something first. Even "hi" counts.';wish.focus();return;}
+ const body=t+'\n\n'+(from.value.trim()?'From: '+from.value.trim()+'\n':'')+(dirty?'(I drew you a doodle too, pasted below.)\n':'')+'\nSent from the wall on Reno K\'s site';
+ const a=document.createElement('a');a.href='mailto:knowingreno@gmail.com?subject='+encodeURIComponent('A note from your wall')+'&body='+encodeURIComponent(body);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+ msg.textContent='Your email app should open now. If it didn\'t, write to knowingreno@gmail.com.';};
+document.getElementById('copy').onclick=async()=>{if(!dirty){msg.textContent='Draw something on the board first.';return;}
+ try{const c=document.createElement('canvas');c.width=ink.width;c.height=ink.height;const x=c.getContext('2d');x.fillStyle='#FEFEFD';x.fillRect(0,0,c.width,c.height);x.drawImage(ink,0,0);const b=await new Promise(r=>c.toBlob(r,'image/png'));await navigator.clipboard.write([new ClipboardItem({'image/png':b})]);msg.textContent='Doodle copied. Paste it into your email.';}
+ catch(e){msg.textContent='Your browser would not copy the image. A screenshot works too.';}};
+}
+</script>
+<script>
+// RENO shape-shifting O engine. Draws on a 2D canvas, deterministic draw(t).
+(function(){
+let FAM='PJS';
+const C={bg:'#FCFCFB',ink:'#202124',blue:'#4C7CF0',green:'#22A889',sun:'#F2A93B',grey:'#5F6368',mist:'#F3F4F2'};
+const W_='#FCFCFB', SOFT='rgba(255,255,255,.38)';
+const c=(x,y,r)=>`M${x-r} ${y}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0Z`;
+const rr=(x,y,w,h,r)=>`M${x+r} ${y}H${x+w-r}Q${x+w} ${y} ${x+w} ${y+r}V${y+h-r}Q${x+w} ${y+h} ${x+w-r} ${y+h}H${x+r}Q${x} ${y+h} ${x} ${y+h-r}V${y+r}Q${x} ${y} ${x+r} ${y}Z`;
+function polar(fn){let s='';for(let i=0;i<=360;i++){const a=-Math.PI/2+i/360*2*Math.PI,r=fn(a+Math.PI/2);s+=(i?'L':'M')+(50+r*Math.cos(a)).toFixed(2)+' '+(50+r*Math.sin(a)).toFixed(2);}return s+'Z';}
+const tri=x=>{x=((x/(2*Math.PI))%1+1)%1;return 1-Math.abs(x*2-1)*2;}; // -1..1 triangle wave, peak at 0
+const heart=(()=>{let s='';for(let i=0;i<=360;i++){const t=Math.PI+i/360*2*Math.PI,x=16*Math.sin(t)**3,y=13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t);s+=(i?'L':'M')+(50+x*2.5).toFixed(2)+' '+(46-y*2.5).toFixed(2);}return s+'Z';})();
+const D=(d,f)=>({d,f});
+const S=[
+ {n:'Dot',d:c(50,50,44),col:'ink'},
+ {n:'Smile',d:c(50,50,42),col:'green',x:[D(c(37,42,5),C.ink),D(c(63,42,5),C.ink),D('M30 57Q50 82 70 57Q50 69 30 57Z',C.ink)]},
+ {n:'Pencil',d:'M40 18Q40 10 50 10Q60 10 60 18L60 72L50 94L40 72Z',rot:40,col:'blue',x:[D('M40 20H60V27H40Z',SOFT),D('M45.5 84L50 94L54.5 84Z',C.ink)]},
+ {n:'Star',d:'M'+[...Array(10)].map((_,i)=>{const a=-Math.PI/2+i*Math.PI/5,r=i%2?19:46;return (50+r*Math.cos(a)).toFixed(2)+' '+(53+r*Math.sin(a)).toFixed(2)}).join('L')+'Z',col:'sun'},
+ {n:'Human',d:'M50 10C58 10 64 16 64 24C64 30 61 34 57 37C72 40 82 52 82 68V90H18V68C18 52 28 40 43 37C39 34 36 30 36 24C36 16 42 10 50 10Z',col:'green'},
+ {n:'Pen nib',d:'M50 8C62 24 70 40 70 56L62 78V92H38V78L30 56C30 40 38 24 50 8Z',rot:-30,col:'ink',x:[D('M48.6 38H51.4V72H48.6Z',W_),D(c(50,40,5),W_)]},
+ {n:'Heart',d:heart,col:'blue'},
+ {n:'Eraser',d:rr(20,34,60,32,8),rot:-22,col:'blue',x:[D('M54 34H72Q80 34 80 42V58Q80 66 72 66H54Z',SOFT)]},
+ {n:'Ghost',d:'M22 50C22 28 34 12 50 12C66 12 78 28 78 50V86Q72 80 66 86Q60 92 56 86Q50 80 44 86Q38 92 34 86Q28 80 22 86Z',col:'blue',x:[D(c(40,46,5.5),W_),D(c(60,46,5.5),W_)]},
+ {n:'Brush',d:'M46.5 8H53.5L55 50H58V60Q58 70 54 80Q51 88 50 95Q49 88 46 80Q42 70 42 60V50H45Z',rot:38,col:'green',x:[D('M42 50H58V58H42Z',SOFT)]},
+ {n:'Bulb',d:'M50 8C68 8 80 22 80 38C80 50 72 58 66 64C63 67 62 70 62 74H38C38 70 37 67 34 64C28 58 20 50 20 38C20 22 32 8 50 8Z',col:'sun',x:[D(rr(38,78,24,6,3),C.ink),D(rr(42,87,16,6,3),C.ink),D('M34 36Q34 22 48 20Q38 26 38 38Z',SOFT)]},
+ {n:'Palette',d:'M50 12C74 12 92 28 90 50C88 66 76 66 68 64C60 62 58 70 62 78C66 88 56 90 48 88C26 86 10 70 12 48C14 28 30 12 50 12Z',col:'sun',x:[D(c(34,36,7),C.blue),D(c(54,26,7),C.green),D(c(72,38,7),W_),D(c(28,60,7),C.ink)]},
+ {n:'Cat',d:'M20 30L22 8L40 22Q50 19 60 22L78 8L80 30Q88 42 86 56C84 76 68 88 50 88C32 88 16 76 14 56Q12 42 20 30Z',col:'ink',x:[D(c(38,50,5),C.sun),D(c(62,50,5),C.sun),D('M45 61H55L50 67Z',W_)]},
+ {n:'Speech',d:'M50 14C74 14 90 28 90 46C90 64 74 78 50 78C46 78 42 77 38 76L18 90L24 70C14 64 10 56 10 46C10 28 26 14 50 14Z',col:'blue',x:[D(c(34,46,5),W_),D(c(50,46,5),W_),D(c(66,46,5),W_)]},
+ {n:'Drop',d:'M50 8C60 26 78 44 78 62C78 78 66 90 50 90C34 90 22 78 22 62C22 44 40 26 50 8Z',col:'blue',x:[D('M34 64Q34 50 42 42Q38 54 40 66Z',SOFT)]},
+ {n:'Cursor',d:'M26 8L26 82L44 66L56 92L68 86L56 61L80 61Z',col:'ink'},
+ {n:'Flower',d:polar(a=>24+20*Math.pow(Math.abs(Math.cos(3*a)),.7)),col:'green',x:[D(c(50,50,11),C.sun)]},
+ {n:'Camera',d:'M14 32H34L40 22H60L66 32H86Q90 32 90 36V80Q90 84 86 84H14Q10 84 10 80V36Q10 32 14 32Z',col:'blue',x:[D(c(50,57,17),W_),D(c(50,57,10),C.ink),D(rr(72,38,10,6,3),W_)]},
+ {n:'Moon',d:'M58 8A42 42 0 1 0 92 66A32 32 0 1 1 58 8Z',col:'sun'},
+ {n:'Bolt',d:'M58 6L20 56H46L38 94L80 40H54Z',col:'sun'},
+ {n:'House',d:'M50 10L90 44H78V88H22V44H10Z',col:'green',x:[D(rr(42,62,16,26,3),W_)]},
+ {n:'Tumbler',d:'M24 16H76V23H73L66 90H34L27 23H24Z',col:'grey',x:[D('M30 34H70L69 42H31Z',SOFT),D('M34 80H66L65.5 85H34.5Z',SOFT)]},
+ {n:'Sun',d:polar(a=>31+11*Math.max(-.2,tri(12*a))),col:'sun'},
+ {n:'Robot',d:'M30 30H47V17C45 16 44 13 44 11C44 7 47 4 50 4C53 4 56 7 56 11C56 13 55 16 53 17V30H70Q80 30 80 40V78Q80 88 70 88H30Q20 88 20 78V40Q20 30 30 30Z',col:'ink',x:[D(c(38,54,7),C.sun),D(c(62,54,7),C.sun),D(rr(38,70,24,6,3),W_)]},
+ {n:'Gear',d:polar(a=>35+7*Math.max(-1,Math.min(1,Math.cos(8*a)*3))),col:'ink',x:[D(c(50,50,12),W_)]},
+ {n:'Eye',d:'M4 50C24 20 76 20 96 50C76 80 24 80 4 50Z',col:'green',x:[D(c(50,50,17),C.ink),D(c(56,44,4.5),W_)]},
+ {n:'Leaf',d:'M16 84C16 40 44 14 88 14C88 58 60 84 16 84Z',col:'green',x:[D('M22 79L76 25L78.5 27.5L24.5 81.5Z',SOFT)]},
+ {n:'Fish',d:'M8 50C24 28 50 22 66 36L90 20L85 50L90 80L66 64C50 78 24 72 8 50Z',col:'blue',x:[D(c(27,46,4.5),W_)]},
+ {n:'Cloud',d:'M26 78C12 78 6 64 16 56C12 40 30 30 40 38C44 22 70 20 74 38C88 36 96 52 88 62C94 72 86 80 76 78Z',col:'blue'},
+ {n:'Rocket',d:'M50 4C64 16 68 36 66 58L80 72L78 88L64 80H36L22 88L20 72L34 58C32 36 36 16 50 4Z',rot:30,col:'blue',x:[D(c(50,40,8),W_),D('M42 80H58L54 92H46Z',C.sun)]},
+ {n:'Crown',d:'M12 28L30 52L50 18L70 52L88 28L80 82H20Z',col:'sun',x:[D(c(50,66,5),W_),D(c(32,68,4),W_),D(c(68,68,4),W_)]},
+ {n:'Note',d:'M40 16L80 8V66C80 76 72 82 64 82C56 82 52 76 52 70C52 62 60 58 68 58C70 58 72 58 72 59V26L48 31V74C48 84 40 90 32 90C24 90 20 84 20 78C20 70 28 66 36 66C38 66 40 66 40 67Z',col:'ink'},
+ {n:'Magnifier',d:'M44 10C63 10 78 25 78 44C78 51 76 57 72 62L92 82L82 92L62 72C57 76 51 78 44 78C25 78 10 63 10 44C10 25 25 10 44 10Z',col:'blue',x:[D(c(44,44,22),W_)]},
+ {n:'Ruler',d:'M6 36H94V64H6Z',rot:-30,col:'sun',x:[...[16,28,40,52,64,76,88].map((x,i)=>D(`M${x-1.2} 36H${x+1.2}V${i%2?46:52}H${x-1.2}Z`,C.ink))]},
+ {n:'Pixel heart',d:'M18 22H40V32H60V22H82V32H92V56H82V66H72V76H60V86H40V76H28V66H18V56H8V32H18Z',col:'blue'},
+ {n:'Triangle',d:'M50 10L92 84H8Z',col:'green'},
+ {n:'Square',d:rr(14,14,72,72,14),rot:12,col:'blue'},
+ {n:'Hexagon',d:polar(a=>{const k=Math.PI/3,b=((a%k)+k)%k-k/2;return 40*Math.cos(Math.PI/6)/Math.cos(b);}),col:'sun'},
+ {n:'Diamond',d:'M50 6L90 50L50 94L10 50Z',col:'ink'},
+ {n:'Plus',d:'M39 10H61V39H90V61H61V90H39V61H10V39H39Z',col:'green'},
+ {n:'Blob',d:polar(a=>38+5*Math.sin(3*a+1)+3*Math.cos(5*a)),col:'sun'},
+ {n:'Apple',d:'M50 30C60 22 82 22 84 46C86 70 68 90 58 88C54 87 52 85 50 85C48 85 46 87 42 88C32 90 14 70 16 46C18 22 40 22 50 30Z',col:'sun',x:[D('M52 26C52 14 60 8 72 8C72 18 64 24 52 26Z',C.green)]},
+ {n:'Kolam star',d:polar(a=>26+18*tri(8*a)),col:'green',x:[D(c(50,50,6),W_)]},
+ {n:'Envelope',d:rr(8,22,84,56,8),col:'blue',x:[D('M12 28L50 56L88 28V35L50 63L12 35Z',SOFT)]},
+ {n:'Pin',d:'M50 94C40 78 18 60 18 38C18 20 32 6 50 6C68 6 82 20 82 38C82 60 60 78 50 94Z',col:'green',x:[D(c(50,38,12),W_)]},
+ {n:'Bookmark',d:'M26 8H74V92L50 72L26 92Z',col:'sun'},
+ {n:'Arrow',d:'M8 40H54V16L92 50L54 84V60H8Z',col:'ink'},
+ {n:'Clover',d:polar(a=>10+32*Math.pow(Math.abs(Math.cos(2*a)),.55)),rot:45,col:'green'},
+ {n:'Sparkle',d:'M50 6C54 38 62 46 94 50C62 54 54 62 50 94C46 62 38 54 6 50C38 46 46 38 50 6Z',col:'blue'},
+ {n:'Dot',d:c(50,50,44),col:'ink'}
+];
+const N=160, NS='http://www.w3.org/2000/svg';
+const svg=document.createElementNS(NS,'svg');svg.style.cssText='position:absolute;width:0;height:0;overflow:hidden';document.body.appendChild(svg);
+function sample(sh){
+  const p=document.createElementNS(NS,'path');p.setAttribute('d',sh.d.split(/(?=M)/)[0]);svg.appendChild(p);
+  const L=p.getTotalLength();let pts=[];for(let i=0;i<N;i++){const q=p.getPointAtLength(L*i/N);pts.push([q.x,q.y]);}
+  svg.removeChild(p);
+  const r=(sh.rot||0)*Math.PI/180,cs=Math.cos(r),sn=Math.sin(r);
+  pts=pts.map(([x,y])=>[50+(x-50)*cs-(y-50)*sn,50+(x-50)*sn+(y-50)*cs]);
+  let A=0;for(let i=0;i<N;i++){const a=pts[i],b=pts[(i+1)%N];A+=a[0]*b[1]-b[0]*a[1];}
+  if(A<0)pts.reverse();
+  let cx=0,cy=0;pts.forEach(p=>{cx+=p[0];cy+=p[1]});cx/=N;cy/=N;
+  let best=0,bd=1e9;pts.forEach((p,i)=>{const a=Math.atan2(p[1]-cy,p[0]-cx),d=Math.abs(Math.atan2(Math.sin(a+Math.PI/2),Math.cos(a+Math.PI/2)));if(d<bd){bd=d;best=i;}});
+  return pts.slice(best).concat(pts.slice(0,best));
+}
+S.forEach(s=>{s.pts=sample(s);s.fill=C[s.col];s.p2=(s.x||[]).map(x=>({p:new Path2D(x.d),f:x.f}));});
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const mix=(a,b,t)=>{a=hex(a);b=hex(b);return`rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join(',')})`;};
+const eio=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const eob=t=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2);};
+const eo=t=>1-Math.pow(1-t,3);
+const cl=(t,a=0,b=1)=>Math.max(a,Math.min(b,t));
+// ---- v2 motion: fewer shapes, AE-style easing, springs, real motion blur ----
+const M=S.length-1;
+const ix=n=>S.findIndex(s=>s.n===n);
+const SEQ=['Dot','Pencil','Star','Smile','Bulb','Heart','Pen nib','Dot'].map(ix);
+const eioq=t=>t<.5?16*t**5:1-Math.pow(-2*t+2,5)/2;           // easeInOutQuint: slow-fast-slow, like AE's 80% influence
+const eoexp=t=>t>=1?1:1-Math.pow(2,-10*t);
+const eioexp=t=>t<=0?0:t>=1?1:t<.5?Math.pow(2,20*t-10)/2:(2-Math.pow(2,-20*t+10))/2;
+const spring=(v,f=20,d=7)=>Math.exp(-d*v)*Math.sin(f*v);       // 0 -> overshoot -> settles
+const STEP=.32, MORPH=.22, T0=.3;
+const MORPH_END=T0+(SEQ.length-1)*STEP;
+const T={pop:0,morph:T0,morphEnd:MORPH_END,open:MORPH_END+.02,ren:MORPH_END+.2,tag:MORPH_END+.75,end:MORPH_END+1.6};
+// one AE-style transition between shape a and b, u = seconds since it started
+function trans(a,b,u,dir,morph=MORPH){
+  const p=cl(u/morph),k=eioexp(p),h=Math.sin(Math.PI*p);
+  let s=1-.05*h, rot=dir*6*h, sx=1, sy=1;
+  if(u>morph){const v=u-morph;s=1+.03*spring(v,16,9);rot=-dir*1.5*spring(v,16,9);}
+  return {i:a,j:b,k,s,rot,sx,sy,v:u-morph};
+}
+function stateAt(t){
+  if(t<T0){const s=eoexp(cl(t/.3));return {i:SEQ[0],j:SEQ[0],k:0,s,rot:0,sx:1,sy:1};}
+  const n=Math.min(SEQ.length-2,Math.floor((t-T0)/STEP)),u=t-T0-n*STEP;
+  return trans(SEQ[n],SEQ[n+1],u,n%2?-1:1);
+}
+function drawShape(ctx,st,cx,cy,size,opts={}){
+  const A=S[st.i],B=S[st.j],k=st.k||0;
+  const sc=size/100;
+  ctx.save();ctx.translate(cx,cy);
+  if(st.rot)ctx.rotate(st.rot*Math.PI/180);
+  const s=st.s==null?1:st.s;ctx.scale(s*(st.sx||1),s*(st.sy||1));
+  ctx.beginPath();
+  for(let n=0;n<N;n++){const a=A.pts[n],b=B.pts[n];const x=(a[0]+(b[0]-a[0])*k-50)*sc,y=(a[1]+(b[1]-a[1])*k-50)*sc;n?ctx.lineTo(x,y):ctx.moveTo(x,y);}
+  ctx.closePath();ctx.fillStyle=opts.fill||mix(A.fill,B.fill,cl((k-.4)/.2));ctx.fill();
+  const det=(s,al)=>{if(al<=0.01||!s.p2.length)return;ctx.save();ctx.globalAlpha=al;ctx.scale(sc,sc);ctx.rotate((s.rot||0)*Math.PI/180);ctx.translate(-50,-50);s.p2.forEach(q=>{ctx.fillStyle=q.f;ctx.fill(q.p);});ctx.restore();};
+  det(A,1-cl(k/.25));det(B,cl((k-.8)/.2));
+  ctx.restore();
+}
+function burst(ctx,st,cx,cy,size){ // AE shape-layer burst on each landing
+  const v=st.v;if(v==null||v<0||v>.26||st.j===st.i)return;const p=eoexp(v/.26);
+  ctx.save();ctx.translate(cx,cy);ctx.strokeStyle=S[st.j].fill;ctx.lineCap='round';ctx.lineWidth=size*.035*(1-p);
+  for(let i=0;i<8;i++){const a=i/8*2*Math.PI+.2,r1=size*(.52+.18*p),r2=size*(.52+.3*p);ctx.beginPath();ctx.moveTo(Math.cos(a)*r1,Math.sin(a)*r1);ctx.lineTo(Math.cos(a)*r2,Math.sin(a)*r2);ctx.stroke();}
+  ctx.restore();}
+function layout(W,H){const vert=H>W;return {vert,fs:vert?W*.24:H*.22};}
+function drawFrame(ctx,W,H,t,mode){
+  ctx.fillStyle=C.bg;ctx.fillRect(0,0,W,H);
+  const {vert,fs}=layout(W,H);
+  ctx.font=`800 ${fs}px ${FAM}`;ctx.textBaseline='alphabetic';
+  const m=ctx.measureText('REN');const cap=m.actualBoundingBoxAscent;const wR=m.width;
+  const oD=cap*1.06, gap=fs*.05, total=wR+gap+oD;
+  const x0=(W-total)/2, base=H/2+cap/2-(vert?fs*.1:fs*.12);
+  const oFx=x0+wR+gap+oD/2, oFy=base-cap/2;
+  if(mode==='loop'){ // static REN, O keeps changing with the same AE transitions
+    ctx.fillStyle=C.ink;ctx.fillText('REN',x0,base);
+    const per=0.95, L=SEQ.length-1, tt=t%(per*L), n=Math.floor(tt/per);
+    drawShape(ctx,trans(SEQ[n],SEQ[n+1],tt-n*per,n%2?-1:1,.28),oFx,oFy,oD/.88);
+    ctx.fillStyle=C.bg;ctx.beginPath();// ring when resting on the dot
+    const last=n===L-1&&tt-n*per>.4;if(last){const r=oD/2*.6*eoexp(cl((tt-n*per-.4)/.35));ctx.arc(oFx,oFy,Math.max(0,r),0,7);ctx.fill();}
+    return;
+  }
+  const big=Math.min(W,H)*.42;
+  const e=eioq(cl((t-T.ren)/.48));
+  const size=big+(oD/.88-big)*e, cx=W/2+(oFx-W/2)*e, cy=H/2+(oFy-H/2)*e;
+  const st=t>=T.morphEnd?trans(SEQ[SEQ.length-2],SEQ[SEQ.length-1],t-T0-(SEQ.length-2)*STEP,1):stateAt(t);
+  if(st.s>0.002){
+    drawShape(ctx,st,cx,cy,size);
+    const ou=t-T.open; if(ou>0){const r=size*.88/2*.6*eoexp(cl(ou/.28));ctx.fillStyle=C.bg;ctx.beginPath();ctx.arc(cx,cy,Math.max(0,r*st.s),0,7);ctx.fill();}
+  }
+  // finishing touches on the O: soft ripples + two tiny twinkles
+  const oR=size*.88/2;
+  [[0,C.blue],[.06,C.sun]].forEach(([d,col])=>{const u=(t-T.open-d)/.4;if(u>0&&u<1){ctx.save();ctx.globalAlpha=(1-u)*.7;ctx.strokeStyle=col;ctx.lineWidth=Math.max(1,oR*.05*(1-u));ctx.beginPath();ctx.arc(cx,cy,oR*(1+.55*eoexp(u)),0,7);ctx.stroke();ctx.restore();}});
+  const tw=(t0,px,py,r,col)=>{const u=t-t0;if(u<0||u>.9)return;const g=u<.25?eoexp(u/.25)*(1+.15*Math.sin(u/.25*Math.PI)):1-eioq(cl((u-.45)/.45));if(g<=0)return;
+    ctx.save();ctx.translate(px,py);ctx.rotate(u*1.2);ctx.scale(g,g);ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(0,-r);ctx.quadraticCurveTo(r*.12,-r*.12,r,0);ctx.quadraticCurveTo(r*.12,r*.12,0,r);ctx.quadraticCurveTo(-r*.12,r*.12,-r,0);ctx.quadraticCurveTo(-r*.12,-r*.12,0,-r);ctx.fill();ctx.restore();};
+  tw(T.ren+.5,cx+oR*.95,cy-oR*.95,oR*.26,C.sun);
+  tw(T.ren+.68,cx+oR*1.25,cy-oR*.35,oR*.13,C.blue);
+  if(t>T.ren){ // REN whips out from behind the O
+    const k=eoexp(cl((t-T.ren-.08)/.55));
+    const edge=cx-size*.88/2;
+    ctx.save();ctx.beginPath();ctx.rect(0,0,edge,H);ctx.clip();
+    ctx.fillStyle=C.ink;ctx.fillText('REN',x0+(edge-x0)*(1-k),base);ctx.restore();
+  }
+  if(t>T.tag){
+    const k=eoexp(cl((t-T.tag)/.4));ctx.globalAlpha=k;ctx.fillStyle=C.grey;
+    const ts=fs*(vert?.13:.14);ctx.font=`500 ${ts}px ${FAM}`;const dy=(1-k)*fs*.18;
+    if(vert){const l1='Helping brands look',l2='as good as they are.';
+      ctx.fillText(l1,(W-ctx.measureText(l1).width)/2,base+fs*.5+dy);ctx.fillText(l2,(W-ctx.measureText(l2).width)/2,base+fs*.5+ts*1.35+dy);}
+    else {const txt='Helping brands look as good as they are.';ctx.fillText(txt,(W-ctx.measureText(txt).width)/2,base+fs*.45+dy);}
+    ctx.globalAlpha=1;
+  }
+}
+// Motion blur: average n sub-frames across a 270-degree shutter (like AE's motion blur switch).
+let off=null;
+function draw(ctx,W,H,t,mode,n=1,fps=30){
+  if(n<=1){drawFrame(ctx,W,H,t,mode);return;}
+  if(!off||off.width!==W||off.height!==H){off=document.createElement('canvas');off.width=W;off.height=H;}
+  const o=off.getContext('2d'),sh=.5/fps;
+  for(let i=0;i<n;i++){const ts=Math.max(0,t-sh/2+sh*i/(n-1));drawFrame(o,W,H,ts,mode);ctx.globalAlpha=1/(i+1);ctx.drawImage(off,0,0);}
+  ctx.globalAlpha=1;
+}
+function sticker(ctx,name,cx,cy,size,rot=0){ // flat sticker: white keyline + soft shadow
+  const i=typeof name==='number'?name:ix(name),A=S[i],sc=size/100;
+  ctx.save();ctx.translate(cx,cy);ctx.rotate(rot*Math.PI/180);
+  const p=new Path2D();A.pts.forEach((q,n)=>{const x=(q[0]-50)*sc,y=(q[1]-50)*sc;n?p.lineTo(x,y):p.moveTo(x,y);});p.closePath();
+  ctx.lineJoin='round';ctx.lineWidth=size*.13;ctx.strokeStyle='#fff';ctx.shadowColor='rgba(32,33,36,.16)';ctx.shadowBlur=size*.08;ctx.shadowOffsetY=size*.035;ctx.stroke(p);
+  ctx.shadowColor='transparent';ctx.fillStyle='#fff';ctx.fill(p);ctx.restore();
+  drawShape(ctx,{i,j:i,k:0,rot},cx,cy,size);
+}
+// ---- site widgets: live wordmark O + one-time opener ----
+function mountO(cv){
+  const ctx=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const tour=['Pencil','Star','Smile','Bulb','Heart','Pen nib'].map(ix),D=ix('Dot');
+  const REST=2.6,SHOW=1.3,MOR=.32,CYC=REST+MOR+SHOW+MOR;let t0=performance.now(),boost=0;
+  cv.closest('a,span,div').addEventListener('mouseenter',()=>{const t=(performance.now()-t0)/1000%(CYC*tour.length),c=t%CYC;if(c<REST)t0-=(REST-c)*1000;});
+  function fr(now){const W=cv.clientWidth*devicePixelRatio,H=cv.clientHeight*devicePixelRatio;if(cv.width!==W){cv.width=W;cv.height=H;}
+    ctx.clearRect(0,0,W,H);const t=still?0:Math.max(0,(now-t0)/1000)%(CYC*tour.length),n=Math.floor(t/CYC),c=t-n*CYC,sh=tour[n];
+    let st,hole=1;
+    if(c<REST){st={i:D,j:D,k:0,s:1};}
+    else if(c<REST+MOR+SHOW){st=trans(D,sh,c-REST,1,MOR);hole=1-cl((c-REST)/.12);}
+    else{st=trans(sh,D,c-REST-MOR-SHOW,-1,MOR);const u=c-REST-2*MOR-SHOW;hole=u>0?eoexp(cl(u/.3)):0;}
+    const OD=W*.835/1.15;drawShape(ctx,st,W/2,H/2,OD/.88);
+    if(hole>0){ctx.save();ctx.globalCompositeOperation='destination-out';ctx.beginPath();ctx.arc(W/2,H/2,OD/2*.6*hole*(st.s||1),0,7);ctx.fill();ctx.restore();}
+    if(!still)requestAnimationFrame(fr);}
+  requestAnimationFrame(fr);
+}
+function opener(){return; /* opener paused for now: delete this return to bring it back */
+  
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const d=document.createElement('div');d.style.cssText='position:fixed;inset:0;z-index:9999;background:#FCFCFB;transition:opacity .5s;cursor:pointer';
+  const cv=document.createElement('canvas');cv.style.cssText='width:100%;height:100%;display:block';d.appendChild(cv);document.body.appendChild(d);
+  const ctx=cv.getContext('2d');let t0=null,done=false;
+  const close=()=>{if(done)return;done=true;d.style.opacity=0;setTimeout(()=>d.remove(),520);};d.addEventListener('click',close);
+  function fr(now){if(done)return;if(t0==null)t0=now;const W=innerWidth*devicePixelRatio,H=innerHeight*devicePixelRatio;if(cv.width!==W){cv.width=W;cv.height=H;}
+    const t=(now-t0)/1000;draw(ctx,W,H,Math.min(t,T.end),'opener',3);if(t>T.end+.3)close();else requestAnimationFrame(fr);}
+  requestAnimationFrame(fr);
+}
+window.RENO={sticker,S,C,draw,drawShape,T,M,eio,SEQ,mountO,opener,setFont:f=>{FAM=f;}};
+})();
+
+{RENO.setFont('"Plus Jakarta Sans"');document.querySelectorAll("canvas.o").forEach(RENO.mountO);document.fonts.load('800 50px "Plus Jakarta Sans"').then(()=>{window.drawStk&&drawStk();RENO.opener();});}
+</script>
+<script>
+/* round 3: about blob cycler, floating brand shapes, documentary player */
+(function(){
+ const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ document.querySelectorAll('[data-blob]').forEach(fg=>{const im=[...fg.querySelectorAll('img')];let i=0;
+  if(still||im.length<2)return;setInterval(()=>{if(document.hidden)return;im[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on');},3200);
+  fg.addEventListener('click',e=>{e.stopPropagation();e.preventDefault();im[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on');},true);});
+ const SH=[['Pencil',.14,.22,74,-14],['Star',.62,.12,58,10],['Smile',.82,.46,80,-6],['Heart',.36,.62,56,12],['Bulb',.70,.80,66,-10],['Pen nib',.18,.84,52,18],['Dot',.50,.38,30,0],['Star',.92,.18,34,-20]];
+ function mount(host){if(host.querySelector('.flo'))return;const fl=document.createElement('div');fl.className='flo';fl.setAttribute('aria-hidden','true');host.prepend(fl);
+  const d=devicePixelRatio||1,items=SH.map(([n,x,y,z,r],k)=>{const c=document.createElement('canvas');c.width=c.height=Math.round(z*1.5*d);c.style.setProperty('--z',z*1.5+'px');c.style.setProperty('--t',(3.2+k*.45)+'s');c.style.left=x*100+'%';c.style.top=y*100+'%';fl.appendChild(c);
+   const o={c,n,r,z,dep:.4+((k*37)%10)/10,tx:0,ty:0,x:0,y:0,rr:0,trr:0};return o;});
+  const draw=()=>{if(!window.RENO)return setTimeout(draw,300);items.forEach(o=>{const x=o.c.getContext('2d');x.clearRect(0,0,o.c.width,o.c.height);RENO.sticker(x,o.n,o.c.width/2,o.c.height/2,o.z*d*.92,o.r);});};draw();
+  if(still)return;let run=false;
+  const tick=()=>{let m=false;items.forEach(o=>{o.x+=(o.tx-o.x)*.08;o.y+=(o.ty-o.y)*.08;o.rr+=(o.trr-o.rr)*.08;if(Math.abs(o.tx-o.x)+Math.abs(o.ty-o.y)>.2)m=true;o.c.style.transform=`translate(${o.x}px,${o.y}px) rotate(${o.rr}deg)`;});run=m;if(m)requestAnimationFrame(tick);};
+  const go=()=>{if(!run){run=true;requestAnimationFrame(tick);}};
+  host.addEventListener('pointermove',e=>{const b=host.getBoundingClientRect(),mx=(e.clientX-b.left)/b.width-.5,my=(e.clientY-b.top)/b.height-.5;
+   items.forEach(o=>{const cb=o.c.getBoundingClientRect(),cx=cb.left+cb.width/2-o.x,cy=cb.top+cb.height/2-o.y,dx=cx-e.clientX,dy=cy-e.clientY,dist=Math.hypot(dx,dy),R=170;
+    let px=-mx*46*o.dep,py=-my*36*o.dep;if(dist<R){const f=(1-dist/R)*70;px+=dx/dist*f;py+=dy/dist*f;}o.tx=px;o.ty=py;o.trr=mx*18*o.dep;});go();});
+  host.addEventListener('pointerleave',()=>{items.forEach(o=>{o.tx=o.ty=o.trr=0;});go();});}
+ const scan=()=>document.querySelectorAll('.ct,.tk-top').forEach(mount);
+ scan();new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-doc]');if(!b)return;e.preventDefault();const box=document.createElement('div');box.className='docbox';box.innerHTML=`<iframe src="${b.dataset.doc}" allow="autoplay; fullscreen" allowfullscreen title="Documentary"></iframe><button aria-label="Close">×</button>`;document.body.appendChild(box);const close=()=>box.remove();box.onclick=ev=>{if(ev.target===box||ev.target.tagName==='BUTTON')close();};addEventListener('keydown',function k(ev){if(ev.key==='Escape'){close();removeEventListener('keydown',k);}});});
+})();
+</script>
+<script>
+(()=>{const f=document.querySelector('[data-ss]');if(!f)return;const im=[...f.querySelectorAll('img')],cap=f.querySelector('figcaption'),dots=f.querySelector('.ss-dots');let i=0,t;
+im.forEach((x,k)=>{const b=document.createElement('button');b.setAttribute('aria-label','Photo '+(k+1));b.onclick=()=>{go(k);run()};dots.appendChild(b)});
+function go(k){im[i].classList.remove('on');dots.children[i].classList.remove('on');i=(k+im.length)%im.length;im[i].classList.add('on');dots.children[i].classList.add('on');cap.textContent=im[i].dataset.c}
+function run(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setInterval(()=>go(i+1),3800)}
+f.onmouseenter=()=>clearInterval(t);f.onmouseleave=run;go(0);run()})();
+</script>
+<script>(function(){var v=document.querySelector('[data-reel] video');if(v&&matchMedia('(max-width:640px)').matches){v.poster='loops/reel-9x16.jpg';v.src='loops/reel-9x16.mp4';}})();</script>
+<script>(function(){if(!matchMedia('(hover:none)').matches||!('IntersectionObserver' in window))return;const io=new IntersectionObserver(es=>es.forEach(x=>x.target.classList.toggle('c',x.isIntersecting)),{rootMargin:'0px -38% 0px -38%'});document.querySelectorAll('.amq .bw').forEach(f=>io.observe(f));})();</script>
+</body>
+</html>
